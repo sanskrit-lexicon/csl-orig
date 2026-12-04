@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 type: software
 title: csl-orig
-message: If you use this software, please cite it.
-license: GPL-3.0
+message: "Usage and citation terms depend on the dictionary: see that dictionary's header file at v02/<code>/<code>header.xml."
 repository-code: https://github.com/sanskrit-lexicon/csl-orig
 keywords:
   - sanskrit
