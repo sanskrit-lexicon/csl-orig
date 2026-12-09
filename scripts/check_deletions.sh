@@ -28,7 +28,7 @@ else
 fi
 
 deleted=()
-while IFS=$'\t' read -r st p1 p2; do
+while IFS=$'\t' read -r st p1 _; do
     [ -n "$p1" ] || continue
     case "$st" in
         D*) candidate="$p1" ;;           # deletion

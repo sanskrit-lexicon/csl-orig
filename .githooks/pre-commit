@@ -22,7 +22,7 @@
 set -uo pipefail
 
 REPO_ROOT="$(git rev-parse --show-toplevel)"
-cd "$REPO_ROOT"
+cd "$REPO_ROOT" || exit 1
 
 # ── 0. Canonical deletions / renames — fail closed unless acknowledged ──────
 echo "pre-commit: deletion-guard"
