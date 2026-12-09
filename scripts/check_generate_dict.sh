@@ -15,12 +15,14 @@
 # iterates EVERY canonical source in the index (or only the named dicts),
 # creates each outdir itself and prints a pass/fail SUMMARY at the end.
 # Exit 0 only if every dictionary passed.
+# CSL_ORIG_PYWORK_V02 overrides the csl-pywork/v02 location (test seam used
+# by the workflow's negative control; default is the sibling checkout).
 
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
-PYWORK_V02="$REPO_ROOT/../csl-pywork/v02"
+PYWORK_V02="${CSL_ORIG_PYWORK_V02:-$REPO_ROOT/../csl-pywork/v02}"
 
 # --all [dict...]: validate every canonical source (or the named subset)
 mode=paths

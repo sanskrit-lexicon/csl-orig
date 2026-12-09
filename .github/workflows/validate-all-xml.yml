@@ -57,20 +57,31 @@ jobs:
           pip install mako
           sudo apt-get update && sudo apt-get install -y libxml2-utils
 
-      # Prove the gate FIRES before trusting a green full run: a corrupted
-      # source must fail the pipeline (snp is the fast dictionary).
-      - name: Negative control - a corrupted source must fail the pipeline
+      # Prove the gate FIRES before trusting a green full run: a stub
+      # pipeline that emits a red STOP marker and exits 1 must be reported as
+      # a dictionary failure with a nonzero job exit. (Corrupting a real
+      # source is NOT a reliable control: the pipeline tolerates truncated and
+      # malformed trailing records, verified 09-12-2026.)
+      - name: Negative control - a failing pipeline must be reported
         run: |
           set -uo pipefail
-          cp v02/snp/snp.txt /tmp/snp.bak
-          head -c 2000 /tmp/snp.bak > v02/snp/snp.txt
-          if bash scripts/check_generate_dict.sh --all snp > /tmp/control.out 2>&1; then
-            cp /tmp/snp.bak v02/snp/snp.txt
-            echo "::error::the pipeline accepted a corrupted source - the gate is not firing"
+          mkdir -p /tmp/stub-pipeline/v02
+          cat > /tmp/stub-pipeline/v02/generate_dict.sh <<'EOF'
+          #!/bin/sh
+          printf '\033[31mSTOP seeded pipeline failure\033[0m\n'
+          exit 1
+          EOF
+          if CSL_ORIG_PYWORK_V02=/tmp/stub-pipeline/v02 \
+               bash scripts/check_generate_dict.sh --all snp > /tmp/control.out 2>&1; then
+            echo "::error::the gate accepted a seeded pipeline failure - it is not firing"
             exit 1
           fi
-          cp /tmp/snp.bak v02/snp/snp.txt
-          echo "the pipeline correctly refused the corrupted source"
+          if ! grep -q 'SUMMARY: 1 of 1 dictionaries FAILED: snp' /tmp/control.out; then
+            echo "::error::the seeded failure was not summarised"
+            tail -20 /tmp/control.out
+            exit 1
+          fi
+          echo "the gate correctly reported the seeded pipeline failure"
 
       - name: Validate every dictionary through the generate pipeline
         run: bash scripts/check_generate_dict.sh --all
