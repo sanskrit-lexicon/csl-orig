@@ -1,3 +1,14 @@
+# Hygiene hooks for the CODE surface, run in CI by
+# .github/workflows/static-checks.yml (pinned pre-commit).
+#
+# Exclusions:
+#   v02/                      dictionary sources are the product of the
+#                             correction lane, not this gate (131 legacy
+#                             files carry trailing whitespace; the encoding
+#                             and deletion guards own them).
+#   update_tooling_parity_    byte-level test INPUTS for the parity
+#   fixtures/                 harness - rewriting their bytes would break it.
+exclude: ^(v02/|scripts/update_tooling_parity_fixtures/)
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
@@ -7,3 +18,6 @@ repos:
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md]
       - id: check-merge-conflict
+        # In CI there is no merge state (MERGE_MSG/MERGE_HEAD), so without this
+        # the hook is a no-op on committed conflict markers.
+        args: [--assume-in-merge]
