@@ -107,10 +107,16 @@ jobs:
             echo "no diff base available for this event — deletion guard skipped"
             exit 0
           fi
-          acks="$(git log --format=%B "$BASE..HEAD" 2>/dev/null \
-            | grep -ioE 'ack-deletion[ :=]+[^ ]+' | sed -E 's/^[^ :=]+[ :=]+//' || true)"
+          # Capture EVERY path after the marker on the line (the old
+          # '[^ ]+' regex kept only the first token and silently dropped
+          # multi-path acks). Extra non-path tokens are harmless:
+          # check_deletions.sh matches acks against the actual D/R paths.
+          extract_acks() {
+            grep -ioE 'ack-deletion[ :=].*' | sed -E 's/^[^ :=]+[ :=]+//' || true
+          }
+          acks="$(git log --format=%B "$BASE..HEAD" 2>/dev/null | extract_acks)"
           if [ -n "$PR_BODY" ]; then
-            body_acks="$(printf '%s\n' "$PR_BODY" | grep -ioE 'ack-deletion[ :=]+[^ ]+' | sed -E 's/^[^ :=]+[ :=]+//' || true)"
+            body_acks="$(printf '%s\n' "$PR_BODY" | extract_acks)"
             acks="$acks $body_acks"
           fi
           export CSL_ORIG_ACK_DELETION="$acks"

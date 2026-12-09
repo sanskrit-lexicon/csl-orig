@@ -129,7 +129,9 @@ jobs:
         run: |
           cd sanskrit-lexicon/hwnorm1
           TIMESTAMP=$(date +%Y%m%d-%H%M%S)
-          if git diff --quiet; then
+          # git status --porcelain, not git diff --quiet: the latter is blind to
+          # untracked files and would silently skip the whole publish chain.
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No changes to commit in hwnorm1"
             echo "No Change In Headword. hwnorm2 and csl-apidev are not updated"
             echo "HW_CHANGED=false" >> $GITHUB_ENV
@@ -242,7 +244,9 @@ jobs:
         run: |
           cd sanskrit-lexicon/hwnorm2
           TIMESTAMP=$(date +%Y%m%d-%H%M%S)
-          if git diff --quiet; then
+          # git status --porcelain, not git diff --quiet: the latter is blind to
+          # untracked files.
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No changes to commit in hwnorm2"
           else
             git add -A
@@ -285,7 +289,9 @@ jobs:
         run: |
           cd sanskrit-lexicon/csl-apidev
           TIMESTAMP=$(date +%Y%m%d-%H%M%S)
-          if git diff --quiet; then
+          # git status --porcelain, not git diff --quiet: the latter is blind to
+          # untracked files.
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No changes to commit in csl-apidev"
           else
             git add -A
