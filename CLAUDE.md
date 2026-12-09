@@ -86,7 +86,8 @@ Do not invent a second workflow.
 - Commit or push dictionary source under `v02/` (the org fence on csl-orig).
 - Write files with `utf-8-sig` (a UTF-8 BOM). After a write:
   `python -c "with open(f,'rb') as x: print(x.read(3).hex())"` must not start
-  `efbbbf`.
+  `efbbbf` (the pre-commit gate enforces this for every non-`v02` file;
+  `check_encoding.py` owns canonical dictionary sources).
 - Comment on Cologne issues unless a human asked (maintainer-noise rule).
 - Treat csl-corrections [`<dict>_printchange.txt`](https://github.com/sanskrit-lexicon/csl-corrections) as a digital/markup fix log — it records deviations from the scanned print. Those files are not in this repo.
 
