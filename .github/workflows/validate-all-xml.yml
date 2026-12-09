@@ -1,0 +1,76 @@
+# Weekly full XML validation: runs the generate_dict pipeline for EVERY
+# canonical dictionary source, not just the ones a diff touched (that is
+# guard-backstop's per-PR job). This is the only gate that would notice a
+# latent breakage sitting untouched in some dictionary.
+#
+# Deliberately NOT per-PR: a full run is ~10-20 min (mw alone is ~40 s).
+# A red run means at least one dictionary failed; the log carries the
+# SUMMARY line plus each dictionary's red-line diagnostics.
+name: Validate all XML
+on:
+  schedule:
+    - cron: '0 4 * * 1'   # Mondays 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: sanskrit-lexicon/csl-orig
+    steps:
+      # Sibling layout required by the pipeline (same as guard-backstop.yml):
+      # every repo checked out under sanskrit-lexicon/.
+      - name: Checkout csl-orig
+        uses: actions/checkout@v7
+        with:
+          path: sanskrit-lexicon/csl-orig
+      - name: Checkout csl-pywork
+        uses: actions/checkout@v7
+        with:
+          repository: sanskrit-lexicon/csl-pywork
+          path: sanskrit-lexicon/csl-pywork
+          fetch-depth: 1
+      - name: Checkout csl-websanlexicon
+        uses: actions/checkout@v7
+        with:
+          repository: sanskrit-lexicon/csl-websanlexicon
+          path: sanskrit-lexicon/csl-websanlexicon
+          fetch-depth: 1
+      - name: Checkout hwnorm1
+        uses: actions/checkout@v7
+        with:
+          repository: sanskrit-lexicon/hwnorm1
+          path: sanskrit-lexicon/hwnorm1
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.10'
+
+      - name: Install pipeline dependencies
+        run: |
+          pip install mako
+          sudo apt-get update && sudo apt-get install -y libxml2-utils
+
+      # Prove the gate FIRES before trusting a green full run: a corrupted
+      # source must fail the pipeline (snp is the fast dictionary).
+      - name: Negative control - a corrupted source must fail the pipeline
+        run: |
+          set -uo pipefail
+          cp v02/snp/snp.txt /tmp/snp.bak
+          head -c 2000 /tmp/snp.bak > v02/snp/snp.txt
+          if bash scripts/check_generate_dict.sh --all snp > /tmp/control.out 2>&1; then
+            cp /tmp/snp.bak v02/snp/snp.txt
+            echo "::error::the pipeline accepted a corrupted source - the gate is not firing"
+            exit 1
+          fi
+          cp /tmp/snp.bak v02/snp/snp.txt
+          echo "the pipeline correctly refused the corrupted source"
+
+      - name: Validate every dictionary through the generate pipeline
+        run: bash scripts/check_generate_dict.sh --all
