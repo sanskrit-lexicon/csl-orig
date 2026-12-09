@@ -1,8 +1,9 @@
 # Static checks for the surface CI itself runs on: GitHub Actions workflow
 # definitions (actionlint), the shell the hooks/scripts carry (shellcheck),
 # the repo's pre-commit hygiene hooks (check-yaml, EOF, trailing
-# whitespace, merge conflicts) which were advisory-only before, and the
-# default ruff rule set (E4,E7,E9,F) over scripts/.
+# whitespace, merge conflicts) which were advisory-only before, the
+# default ruff rule set (E4,E7,E9,F) over scripts/, and the Markdown link
+# guard (internal targets + anchors must resolve).
 # No v02/ contact; runs in seconds on every PR.
 #
 # Why pinned versions: the runner fleet does not guarantee either binary on
@@ -153,3 +154,23 @@ jobs:
             exit 1
           fi
           echo "ruff correctly refused the seeded defect"
+
+  # Repository-local Markdown link guard: internal targets, anchors and
+  # GitHub blob/tree URLs into this repo must resolve to real paths. External
+  # URLs are deliberately not fetched (offline, deterministic).
+  md-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Markdown link guard (internal targets + anchors)
+        run: python3 scripts/check_md_links.py
+      - name: Negative control - the guard must refuse a seeded defect
+        run: |
+          set -euo pipefail
+          d="$(mktemp -d)"
+          printf '# Real heading\n\n[a](missing.md)\n[b](#no-such-heading)\n' > "$d/seed.md"
+          if python3 scripts/check_md_links.py "$d/seed.md"; then
+            echo "::error::the link guard accepted a seeded defect - the gate is not firing"
+            exit 1
+          fi
+          echo "the link guard correctly refused the seeded defect"
