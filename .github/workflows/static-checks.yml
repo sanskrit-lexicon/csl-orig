@@ -1,7 +1,8 @@
 # Static checks for the surface CI itself runs on: GitHub Actions workflow
 # definitions (actionlint), the shell the hooks/scripts carry (shellcheck),
-# and the repo's pre-commit hygiene hooks (check-yaml, EOF, trailing
-# whitespace, merge conflicts) which were advisory-only before.
+# the repo's pre-commit hygiene hooks (check-yaml, EOF, trailing
+# whitespace, merge conflicts) which were advisory-only before, and the
+# default ruff rule set (E4,E7,E9,F) over scripts/.
 # No v02/ contact; runs in seconds on every PR.
 #
 # Why pinned versions: the runner fleet does not guarantee either binary on
@@ -125,3 +126,30 @@ jobs:
           expect_refuse "check-yaml" check-yaml .negctl.yml 'a: [\n'
           expect_refuse "check-merge-conflict" check-merge-conflict .negctl.md '<<<<<<< HEAD\n=======\n>>>>>>> other\n'
           exit "$rc"
+
+  # Default pycodestyle/pyflakes rule set (E4,E7,E9,F) over the code surface,
+  # on the same pinned ruff as f821-gate.yml. v02/ is out of scope by design:
+  # its dictionary tooling is not maintained here (149 legacy findings) and
+  # the F821 gate already covers the whole repo for the one class that matters
+  # everywhere. --isolated makes the run independent of any ruff config.
+  ruff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install pinned ruff v0.16.5
+        run: python -m pip install --quiet --disable-pip-version-check "ruff==0.16.5"
+      - name: ruff (default rule set, scripts/)
+        run: ruff check --isolated --select E4,E7,E9,F --output-format=github scripts/
+      - name: Negative control - ruff must refuse a seeded defect
+        run: |
+          set -euo pipefail
+          d="$(mktemp -d)"
+          printf 'import json\nprint("hi")\n' > "$d/bad.py"
+          if ruff check --isolated --select E4,E7,E9,F "$d/bad.py"; then
+            echo "::error::ruff accepted a seeded defect - the gate is not firing"
+            exit 1
+          fi
+          echo "ruff correctly refused the seeded defect"
