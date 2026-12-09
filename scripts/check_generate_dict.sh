@@ -9,12 +9,25 @@
 # (pass_filenames: true).  The outdir convention matches the project:
 #   cd ../csl-pywork/v02 && sh generate_dict.sh <dict> ../../<dict>
 # which targets the sibling directory /path/to/sanskrit-lexicon/<dict>.
+#
+# --all mode (weekly full validation, validate-all-xml.yml):
+#   scripts/check_generate_dict.sh --all [dict...]
+# iterates EVERY canonical source in the index (or only the named dicts),
+# creates each outdir itself and prints a pass/fail SUMMARY at the end.
+# Exit 0 only if every dictionary passed.
 
 set -uo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 PYWORK_V02="$REPO_ROOT/../csl-pywork/v02"
+
+# --all [dict...]: validate every canonical source (or the named subset)
+mode=paths
+if [ "${1:-}" = "--all" ]; then
+    mode=all
+    shift
+fi
 
 # ---------------------------------------------------------------------------
 # Prerequisite check — hard block if csl-pywork is absent
@@ -27,22 +40,33 @@ if [ ! -d "$PYWORK_V02" ]; then
 fi
 
 # ---------------------------------------------------------------------------
-# Collect the unique dict names from staged v02/<dict>/... paths
+# Collect the dict names to check
 # (bash 3.2-compatible — no associative arrays)
 # ---------------------------------------------------------------------------
 dicts=()
-while IFS= read -r dict; do
-    dicts+=("$dict")
-done < <(
-    for f in "$@"; do
-        if [[ "$f" =~ ^v02/([^/]+)/ ]]; then
-            echo "${BASH_REMATCH[1]}"
-        fi
-    done | sort -u
-)
+if [ "$mode" = all ]; then
+    if [ "$#" -gt 0 ]; then
+        dicts=("$@")
+    else
+        while IFS= read -r dict; do
+            dicts+=("$dict")
+        done < <(git -C "$REPO_ROOT" ls-files 'v02/*/*.txt' \
+            | awk -F/ '$1=="v02" && $3==$2".txt" {print $2}' | sort -u)
+    fi
+else
+    while IFS= read -r dict; do
+        dicts+=("$dict")
+    done < <(
+        for f in "$@"; do
+            if [[ "$f" =~ ^v02/([^/]+)/ ]]; then
+                echo "${BASH_REMATCH[1]}"
+            fi
+        done | sort -u
+    )
+fi
 
 if [ "${#dicts[@]}" -eq 0 ]; then
-    # Nothing under v02/<dict>/ was staged — nothing to do.
+    # Nothing under v02/<dict>/ was staged (or no canonical source exists) — nothing to do.
     exit 0
 fi
 # H3631 fix pass 07-11: a v02/ dir with no canonical <dict>.txt in the index
@@ -67,12 +91,13 @@ fi
 dicts=("${real_dicts[@]}")
 
 # ---------------------------------------------------------------------------
-# Partial-staging guard: the pipeline reads WORKTREE bytes, while the commit
-# records the STAGED blob. If the two differ (e.g. after `git add -p`), a run
-# here would bless content that is NOT being committed. Fail closed and ask
-# for convergence; the encoding stage (.githooks/pre-commit step 1 / CI stage
-# 1a) validates the staged blob itself.
+# Partial-staging guard (paths mode only): the pipeline reads WORKTREE bytes,
+# while the commit records the STAGED blob. If the two differ (e.g. after
+# `git add -p`), a run here would bless content that is NOT being committed.
+# Fail closed and ask for convergence; the encoding stage
+# (.githooks/pre-commit step 1 / CI stage 1a) validates the staged blob itself.
 # ---------------------------------------------------------------------------
+if [ "$mode" = paths ]; then
 for dict in "${dicts[@]}"; do
     canon="v02/$dict/$dict.txt"
     if git -C "$REPO_ROOT" diff --quiet -- "$canon" 2>/dev/null; then
@@ -85,11 +110,13 @@ for dict in "${dicts[@]}"; do
         exit 1
     fi
 done
+fi
 
 # ---------------------------------------------------------------------------
 # Run the pipeline for each affected dict
 # ---------------------------------------------------------------------------
 overall_exit=0
+failed=()
 
 for dict in "${dicts[@]}"; do
     outdir_abs="$REPO_ROOT/../$dict"   # absolute path to target dir
@@ -98,10 +125,14 @@ for dict in "${dicts[@]}"; do
     echo ""
     echo "=== [generate-dict-check] dict='$dict' ==="
 
+    if [ "$mode" = all ]; then
+        mkdir -p "$outdir_abs"
+    fi
     if [ ! -d "$outdir_abs" ]; then
         echo "ERROR: output directory does not exist: $outdir_abs"
         echo "  Cannot run generate_dict.sh for '$dict' — pre-build the target first."
         overall_exit=1
+        failed+=("$dict")
         continue
     fi
 
@@ -135,10 +166,18 @@ for dict in "${dicts[@]}"; do
         fi
         echo "------"
         overall_exit=1
+        failed+=("$dict")
     else
         echo "OK: generate_dict.sh passed for '$dict' (exit status 0, no red lines)."
     fi
 done
 
 echo ""
+if [ "$mode" = all ]; then
+    if [ "${#failed[@]}" -eq 0 ]; then
+        echo "=== [generate-dict-check] SUMMARY: all ${#dicts[@]} dictionaries OK ==="
+    else
+        echo "=== [generate-dict-check] SUMMARY: ${#failed[@]} of ${#dicts[@]} dictionaries FAILED: ${failed[*]} ==="
+    fi
+fi
 exit $overall_exit

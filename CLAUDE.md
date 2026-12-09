@@ -76,6 +76,10 @@ Do not invent a second workflow.
    rule set over `scripts/` + the Markdown link guard over all docs, each
    with a seeded-defect negative control
    ([`static-checks.yml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/static-checks.yml)).
+8. **Validate all XML** — weekly (Mon 04:00 UTC) + manual: the generate
+   pipeline for EVERY canonical dictionary via
+   `scripts/check_generate_dict.sh --all`, with a corrupted-source negative
+   control ([`validate-all-xml.yml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/validate-all-xml.yml)).
 
 ## Do not
 
