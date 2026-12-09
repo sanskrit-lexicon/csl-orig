@@ -33,7 +33,9 @@ in this very commit — that path is vetted by the stage-0 deletion guard
 (`scripts/check_deletions.sh --cached`), which fails closed unless explicitly
 acknowledged. Either way there is no canonical source to encode-check here.
 """
-import os, subprocess, sys
+import os
+import subprocess
+import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'v02')
