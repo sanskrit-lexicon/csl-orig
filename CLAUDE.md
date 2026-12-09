@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 14-06-2026 · Last updated: 07-11-2026 (H4575 trigger precision: encoding-guard also fires on `scripts/check_encoding.py` and its own YAML; guard-backstop inventory from H7474)_
+_Created: 14-06-2026 · Last updated: 09-12-2026 (agent clone recipe pointer)_
 
 **csl-orig** is the Cologne Digital Sanskrit Dictionaries **data store**.
 Canonical digitised text lives at [`v02/<dict>/<dict>.txt`](https://github.com/sanskrit-lexicon/csl-orig/tree/main/v02)
@@ -8,6 +8,11 @@ Canonical digitised text lives at [`v02/<dict>/<dict>.txt`](https://github.com/s
 frontend.
 
 ## How to run
+
+Cloning for ONE dictionary? Use the slim partial + sparse recipe in
+[docs/AGENT_CLONE_RECIPE.md](https://github.com/sanskrit-lexicon/csl-orig/blob/main/docs/AGENT_CLONE_RECIPE.md)
+(measured 5.8 s / 2.0 MB vs 1.4 GB for a full clone) instead of cloning the
+whole data store.
 
 Agents **never commit or push dictionary source** under `v02/` — not even a
 one-line dictionary fix. Prepare the change locally, XML-validate, then
