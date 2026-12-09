@@ -1,0 +1,90 @@
+# Static checks for the surface CI itself runs on: GitHub Actions workflow
+# definitions (actionlint) and the shell the hooks/scripts carry (shellcheck).
+# No v02/ contact; runs in seconds on every PR.
+#
+# Why pinned versions: the runner fleet does not guarantee either binary on
+# PATH, and a moving "latest" would silently change the gate. actionlint is
+# checksum-verified against its published release checksums; shellcheck
+# releases publish no checksum asset, so it is pinned by version only.
+#
+# actionlint integrates shellcheck for `run:` blocks itself. Its checks run at
+# WARNING severity: info-level findings in the v02 tooling loops include
+# intentional word splitting (`for dict in $DICTCODES`), which quoting would
+# break. The explicit shellcheck step covers scripts/ + .githooks/ at full
+# severity, where the scope is small and every finding is fixable.
+name: Static checks
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  actionlint-shellcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install pinned actionlint v1.7.12 (checksum-verified)
+        run: |
+          set -euo pipefail
+          cd "$(mktemp -d)"
+          base="https://github.com/rhysd/actionlint/releases/download/v1.7.12"
+          curl -fsSLO "$base/actionlint_1.7.12_linux_amd64.tar.gz"
+          curl -fsSLO "$base/actionlint_1.7.12_checksums.txt"
+          sha256sum --check --ignore-missing actionlint_1.7.12_checksums.txt
+          tar xzf actionlint_1.7.12_linux_amd64.tar.gz actionlint
+          sudo install -m 0755 actionlint /usr/local/bin/actionlint
+          actionlint --version
+
+      - name: Install pinned shellcheck v0.12.0
+        run: |
+          set -euo pipefail
+          cd "$(mktemp -d)"
+          curl -fsSLO "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz"
+          tar xJf shellcheck-v0.12.0.linux.x86_64.tar.xz
+          sudo install -m 0755 shellcheck-v0.12.0/shellcheck /usr/local/bin/shellcheck
+          shellcheck --version | head -2
+
+      - name: actionlint (workflow schema, expressions, embedded shell at warning severity)
+        run: actionlint -no-color -shellcheck='shellcheck -S warning' .github/workflows/*.yml
+
+      - name: shellcheck (scripts + hook)
+        run: shellcheck -f gcc scripts/*.sh .githooks/pre-commit
+
+      # The gate must actually REFUSE bad input, not merely exist: seed one
+      # defect per tool and require a nonzero exit.
+      - name: Negative control - actionlint must refuse a seeded defect
+        run: |
+          set -euo pipefail
+          d="$(mktemp -d)"
+          cat > "$d/bad.yml" <<'EOF'
+          name: seeded
+          on: push
+          jobs:
+            x:
+              needs: no-such-job
+              runs-on: ubuntu-latest
+              steps:
+                - run: echo hi
+                  uses: actions/checkout@v7
+          EOF
+          if actionlint -no-color "$d/bad.yml"; then
+            echo "::error::actionlint accepted a seeded defect - the gate is not firing"
+            exit 1
+          fi
+          echo "actionlint correctly refused the seeded defect"
+
+      - name: Negative control - shellcheck must refuse a seeded defect
+        run: |
+          set -euo pipefail
+          d="$(mktemp -d)"
+          printf '#!/bin/bash\nfoo="a b"\necho $foo\n' > "$d/bad.sh"
+          if shellcheck "$d/bad.sh"; then
+            echo "::error::shellcheck accepted a seeded defect - the gate is not firing"
+            exit 1
+          fi
+          echo "shellcheck correctly refused the seeded defect"

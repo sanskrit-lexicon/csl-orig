@@ -31,7 +31,7 @@ expect_fail() { # name marker cmd...
     local out rc
     out="$(git -C "$FIX" commit -q -m "$name" 2>&1)"
     rc=$?
-    if [ "$rc" -ne 0 ] && printf '%s\n' "$out" | grep -q "$marker"; then
+    if [ "$rc" -ne 0 ] && grep -q "$marker" <<< "$out"; then
         pass "$name (rejected, marker matched)"
     else
         fail "$name (rc=$rc, expected rejection containing '$marker')"
@@ -84,8 +84,7 @@ for d in td1 td2; do
 done
 git -C "$FIX" add v02 scripts .githooks
 git -C "$FIX" config core.hooksPath .githooks
-out="$(git -C "$FIX" commit -q -m seed 2>&1)"
-if [ $? -ne 0 ]; then
+if ! out="$(git -C "$FIX" commit -q -m seed 2>&1)"; then
     fail "fixture seed commit (hook rejected the valid seed)"
     printf '%s\n' "$out" | sed 's/^/    | /'
     exit 1
@@ -130,8 +129,7 @@ expect_fail "S5 O3 canonical deletion" "deleted/renamed away"
 
 note "S5b deletion acknowledged via CSL_ORIG_ACK_DELETION"
 git -C "$FIX" rm -q v02/td1/td1.txt
-out="$(CSL_ORIG_ACK_DELETION="v02/td1/td1.txt" git -C "$FIX" commit -q -m "S5b acked deletion" 2>&1)"
-if [ $? -eq 0 ]; then
+if out="$(CSL_ORIG_ACK_DELETION="v02/td1/td1.txt" git -C "$FIX" commit -q -m "S5b acked deletion" 2>&1)"; then
     pass "S5b acked deletion"
 else
     fail "S5b acked deletion (expected commit to succeed)"
