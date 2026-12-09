@@ -190,9 +190,9 @@ def scenario_ack_extraction(tmp):
     cases = [
         ('commit message, two-path ack',
          'cleanup\n\nack-deletion: v02/aaa/aaa.txt v02/bbb/bbb.txt', '', 0),
-        ('PR body, two-path ack', 'cleanup', 
+        ('PR body, two-path ack', 'cleanup',
          'ack-deletion: v02/aaa/aaa.txt v02/bbb/bbb.txt', 0),
-        ('commit message, single ack (second path unacked)', 
+        ('commit message, single ack (second path unacked)',
          'cleanup\n\nack-deletion: v02/aaa/aaa.txt', '', 1),
         ('no ack at all', 'cleanup', '', 1),
         ('ack=all escape', 'cleanup\n\nack-deletion: all', '', 0),
