@@ -73,8 +73,8 @@ Do not invent a second workflow.
    expressions, embedded shell at warning severity) + pinned `shellcheck`
    over `scripts/` and `.githooks/` + the repo's pre-commit hygiene hooks
    (check-yaml, EOF, trailing whitespace, merge conflicts) + the default ruff
-   rule set over `scripts/` + the Markdown link guard over all docs, each
-   with a seeded-defect negative control
+   rule set over `scripts/` + the Markdown link guard over all docs + the
+   workflow-logic scenario suite, each with a seeded-defect negative control
    ([`static-checks.yml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/static-checks.yml)).
 8. **Validate all XML** — weekly (Mon 04:00 UTC) + manual: the generate
    pipeline for EVERY canonical dictionary via
