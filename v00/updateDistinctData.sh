@@ -18,4 +18,3 @@ do
 	wget -O csl-data/"$dict"Scan/2020/orig/"${dict,,}".txt https://www.sanskrit-lexicon.uni-koeln.de/scans/"$dict"Scan/2014/orig/"${dict,,}".txt
 	wget -O csl-data/"$dict"Scan/2020/orig/hwextra/"${dict,,}"_hwextra.txt https://www.sanskrit-lexicon.uni-koeln.de/scans/"$dict"Scan/2014/pywork/hwextra/"${dict,,}"_hwextra.txt
 done
-

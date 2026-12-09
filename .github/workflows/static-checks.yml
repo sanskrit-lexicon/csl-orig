@@ -1,5 +1,7 @@
 # Static checks for the surface CI itself runs on: GitHub Actions workflow
-# definitions (actionlint) and the shell the hooks/scripts carry (shellcheck).
+# definitions (actionlint), the shell the hooks/scripts carry (shellcheck),
+# and the repo's pre-commit hygiene hooks (check-yaml, EOF, trailing
+# whitespace, merge conflicts) which were advisory-only before.
 # No v02/ contact; runs in seconds on every PR.
 #
 # Why pinned versions: the runner fleet does not guarantee either binary on
@@ -88,3 +90,38 @@ jobs:
             exit 1
           fi
           echo "shellcheck correctly refused the seeded defect"
+
+  # The repo's .pre-commit-config.yaml hooks (check-yaml, end-of-file-fixer,
+  # trailing-whitespace, check-merge-conflict) were advisory-only: nothing ran
+  # them, and the custom .githooks/pre-commit does not include them.
+  pre-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install pinned pre-commit v4.7.0
+        run: python -m pip install --quiet --disable-pip-version-check "pre-commit==4.7.0"
+      - name: pre-commit (all files)
+        run: pre-commit run --all-files --show-diff-on-failure
+      - name: Negative control - every hook must refuse its seeded defect
+        run: |
+          set -uo pipefail
+          rc=0
+          expect_refuse() { # name hook file content
+            local name="$1" hook="$2" file="$3" content="$4"
+            printf '%b' "$content" > "$file"
+            if pre-commit run "$hook" --files "$file" >/dev/null 2>&1; then
+              echo "::error::$name: hook '$hook' accepted a seeded defect - the gate is not firing"
+              rc=1
+            else
+              echo "$name: '$hook' correctly refused the seeded defect"
+            fi
+            rm -f "$file"
+          }
+          expect_refuse "trailing-whitespace" trailing-whitespace .negctl.txt 'x  \n'
+          expect_refuse "end-of-file-fixer" end-of-file-fixer .negctl.md 'no final newline'
+          expect_refuse "check-yaml" check-yaml .negctl.yml 'a: [\n'
+          expect_refuse "check-merge-conflict" check-merge-conflict .negctl.md '<<<<<<< HEAD\n=======\n>>>>>>> other\n'
+          exit "$rc"

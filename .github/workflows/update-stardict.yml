@@ -76,7 +76,7 @@ jobs:
           path: indic-dict/stardict-sanskrit
           token: ${{ secrets.PAT_TOKEN }}
           fetch-depth: 1
-          
+
       # 5. Checkout hwnorm1 repository
       - name: Checkout hwnorm1
         if: steps.changed-files.outputs.any_changed == 'true'
@@ -110,10 +110,10 @@ jobs:
           mkdir -p input
           # Copy hwnorm1c.txt
           cp ../hwnorm1/sanhw1/hwnorm1c.txt input/hwnorm1c.txt
-          
+
           # Extract unique dictionary codes (XXX) from changed v02/XXX/ files
           CHANGED_DICTS=$(printf '%s\n' "$ALL_CHANGED" | tr ' ' '\n' | grep '^v02/' | awk -F'/' '{print $2}' | sort -u)
-          
+
           if [ -z "$CHANGED_DICTS" ]; then
             echo "No changes in v02/ folders. Skipping transformation."
           else

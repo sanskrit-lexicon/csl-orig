@@ -99,14 +99,14 @@ jobs:
         run: |
           mkdir -p sanskrit-lexicon/pd/orig
           mkdir -p sanskrit-lexicon/pd/pywork/hwextra
-          
+
           ( cd sanskrit-lexicon/pd/orig
             curl -L -o pdtxt.zip https://www.sanskrit-lexicon.uni-koeln.de/scans/PDScan/2020/downloads/pdtxt.zip
             unzip -o pdtxt.zip
             mv txt/* . 2>/dev/null || true
             rm -rf txt pdtxt.zip
           )
-          
+
           touch sanskrit-lexicon/pd/pywork/hwextra/pd_hwextra.txt
 
       - name: Run redo_xampp_all.sh
@@ -324,7 +324,7 @@ jobs:
         run: |
           mkdir -p /tmp/csl-sqlite-lslinks
           cd /tmp/csl-sqlite-lslinks
-          
+
           # Copy LS links sqlite files from csl-lslink/zip
           LSLINK_DIR="$GITHUB_WORKSPACE/sanskrit-lexicon/csl-lslink/zip"
           if [ -d "$LSLINK_DIR" ] && [ -n "$(ls -A "$LSLINK_DIR" 2>/dev/null)" ]; then

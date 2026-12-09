@@ -71,8 +71,9 @@ Do not invent a second workflow.
    guard scripts, or `.githooks/`.
 7. **Static checks** — pinned `actionlint` over the workflow YAML (schema,
    expressions, embedded shell at warning severity) + pinned `shellcheck`
-   over `scripts/` and `.githooks/`, each with a seeded-defect negative
-   control ([`static-checks.yml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/static-checks.yml)).
+   over `scripts/` and `.githooks/` + the repo's pre-commit hygiene hooks
+   (check-yaml, EOF, trailing whitespace, merge conflicts), each with a
+   seeded-defect negative control ([`static-checks.yml`](https://github.com/sanskrit-lexicon/csl-orig/blob/main/.github/workflows/static-checks.yml)).
 
 ## Do not
 
