@@ -101,7 +101,12 @@ jobs:
           mkdir -p sanskrit-lexicon/pd/pywork/hwextra
 
           ( cd sanskrit-lexicon/pd/orig
-            curl -L -o pdtxt.zip https://www.sanskrit-lexicon.uni-koeln.de/scans/PDScan/2020/downloads/pdtxt.zip
+            # A transient network hiccup must not kill the weekly lane:
+            # -f makes curl fail loudly instead of saving an error page,
+            # --retry rides out the hiccup. Without this the 06-12-2026 run
+            # died here (unzip exit 9 on a missing zipfile).
+            curl -fL --retry 3 --retry-delay 5 --retry-all-errors \
+              -o pdtxt.zip https://www.sanskrit-lexicon.uni-koeln.de/scans/PDScan/2020/downloads/pdtxt.zip
             unzip -o pdtxt.zip
             mv txt/* . 2>/dev/null || true
             rm -rf txt pdtxt.zip
