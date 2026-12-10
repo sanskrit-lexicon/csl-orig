@@ -104,8 +104,10 @@ jobs:
             # A transient network hiccup must not kill the weekly lane:
             # -f makes curl fail loudly instead of saving an error page,
             # --retry rides out the hiccup. Without this the 06-12-2026 run
-            # died here (unzip exit 9 on a missing zipfile).
-            curl -fL --retry 3 --retry-delay 5 --retry-all-errors \
+            # died here (unzip exit 9 on a missing zipfile). The Cologne
+            # server intermittently answers 500 to runner IPs (200 from
+            # elsewhere, 10-12-2026), so the retry budget spans minutes.
+            curl -fL --retry 5 --retry-delay 15 --retry-max-time 300 --retry-all-errors \
               -o pdtxt.zip https://www.sanskrit-lexicon.uni-koeln.de/scans/PDScan/2020/downloads/pdtxt.zip
             unzip -o pdtxt.zip
             mv txt/* . 2>/dev/null || true
