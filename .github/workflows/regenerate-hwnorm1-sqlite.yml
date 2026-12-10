@@ -99,6 +99,13 @@ jobs:
         run: |
           mkdir -p sanskrit-lexicon/pd/orig
           mkdir -p sanskrit-lexicon/pd/pywork/hwextra
+          # generate_orig.sh reads PD sources from csl-orig/v02/pd/ (inventory:
+          # pd.txt, pd-meta2.txt, pdheader.xml, pd_hwextra.txt), and PD cannot
+          # live in csl-orig itself (copyright). Stage the fetched files into
+          # the EPHEMERAL runner checkout - nothing is ever committed there.
+          # Without this, generate_dict.sh pd fails and hwnorm1's redo.sh dies
+          # on the missing pdhw2.txt (10-12-2026 run).
+          mkdir -p sanskrit-lexicon/csl-orig/v02/pd
 
           ( cd sanskrit-lexicon/pd/orig
             # A transient network hiccup must not kill the weekly lane:
@@ -112,9 +119,11 @@ jobs:
             unzip -o pdtxt.zip
             mv txt/* . 2>/dev/null || true
             rm -rf txt pdtxt.zip
+            cp pd.txt pdheader.xml pd-meta2.txt ../../csl-orig/v02/pd/
           )
 
           touch sanskrit-lexicon/pd/pywork/hwextra/pd_hwextra.txt
+          cp sanskrit-lexicon/pd/pywork/hwextra/pd_hwextra.txt sanskrit-lexicon/csl-orig/v02/pd/
 
       - name: Run redo_xampp_all.sh
         run: |
