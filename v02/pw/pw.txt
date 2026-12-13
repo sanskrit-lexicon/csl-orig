@@ -5266,7 +5266,7 @@
 {#ajugupsu#}¦ <lex>Adj.</lex> {%keinen Widerwillen gegen Etwas habend, nicht wählerisch%} <ls>Ind. St. 10,63</ls>.
 <LEND>
 <L>1381<pc>1-016-c<k1>ajur<k2>aju/r
-{#aju/r#} und {#ajurya/#}¦ (auch {#ajuria/#}) <lex>Adj.</lex> {%nicht alternd, unvergänglich%}. {#˚yam#} <lex>Adv.</lex> <ls>ṚV. 1,146,4. 5,69,1</ls>.
+{#aju/r#} und {#ajurya/#}¦ (auch {#ajuria/#}) <lex>Adj.</lex> {%nicht alternd, unvergänglich%}. {#˚yam#} <lex>Adv.</lex> <ls>ṚV. 1,146,4.</ls> <ls n="ṚV.">5,69,1</ls>.
 <LEND>
 <L>1381.1<pc>1-016-c<k1>ajurya<k2>ajurya/
 {{Lbody=1381}}
@@ -12409,7 +12409,7 @@
 {#anadButa#}¦ <lex>Adj.</lex> {%nicht wunderbar oder%} <lex>n.</lex> {%kein Wunder%} <ls>Spr. 240</ls>.
 <LEND>
 <L>3301<pc>1-039-a<k1>anadyatana<k2>anadyatana
-{#anadyatana#}¦ <lex>m.</lex> {%der nichtheutige Tag, Nicht derselbe [Page1-039-b] Tag%} <ls n="Chr.">240,25</ls>. <ls>P. 3,3,15. 5,3,21</ls>. {#BUtAna˚#} {%nicht derselbe Tag in der Vergangenheit,%} {#Bavizyadana˚#} {%nicht derselbe Tag in der Zukunft%} <ls>Chr. 243,33</ls>. Spitzfindig erklärt als {%den heutigen, denselben Tag nicht enthaltend%} <ls n="Chr.">240,27</ls>. <ls n="Chr. 240,">28</ls>. {#˚vat#} <lex>Adv.</lex> <ls n="Chr.">243,30</ls>.
+{#anadyatana#}¦ <lex>m.</lex> {%der nichtheutige Tag, Nicht derselbe [Page1-039-b] Tag%} <ls n="Chr.">240,25</ls>. <ls>P. 3,3,15.</ls> <ls n="P.">5,3,21</ls>. {#BUtAna˚#} {%nicht derselbe Tag in der Vergangenheit,%} {#Bavizyadana˚#} {%nicht derselbe Tag in der Zukunft%} <ls>Chr. 243,33</ls>. Spitzfindig erklärt als {%den heutigen, denselben Tag nicht enthaltend%} <ls n="Chr.">240,27</ls>. <ls n="Chr. 240,">28</ls>. {#˚vat#} <lex>Adv.</lex> <ls n="Chr.">243,30</ls>.
 <LEND>
 <L>3302<pc>1-039-b<k1>anaDaHpatana<k2>anaDaHpatana
 {#anaDaHpatana#}¦ <lex>n.</lex> {%das Nichtherabstürzen%} <ls>Comm. zu TĀṆḌYA-BR. 17,4,2</ls>.
@@ -26806,7 +26806,7 @@
 <div n="3">— ζ〉 {%gegen, in Bezug auf, auf, über%}.
 <div n="3">— η〉 *in distributiver <ab>Bed.</ab>, die aber schon im wiederholten <ab>Acc.</ab> liegt.
 <div n="2">— b〉 mit <ab>Abl.</ab>
-<div n="3">— α〉 {%mit Ausschluss von, ohne%} <ls>ṚV. 1,139,8. 10,25,3</ls>.
+<div n="3">— α〉 {%mit Ausschluss von, ohne%} <ls>ṚV. 1,139,8.</ls> <ls n="ṚV.">10,25,3</ls>.
 <div n="3">— β〉 {%hervor, — aus%} <ls>Spr. 3573</ls> (wohl fehlerhaft für {#aDi#}).
 <LEND>
 <L>7253<pc>1-085-a<k1>aBika<k2>aBika
@@ -27098,7 +27098,7 @@
 <L>7326<pc>1-085-c<k1>aBijita<k2>aBijita
 {#aBijita#}¦ <lex>m.</lex>
 <div n="1">— 1〉 = {#aBijit#} 2〉b〉 <ls>MBH. 13,64,27</ls>.
-<div n="1">— 2〉 = {#aBijit#} 2〉c〉 <ls>MBH. 1,123,6</ls>. <ls>HARIV. 3248. 3317</ls>.
+<div n="1">— 2〉 = {#aBijit#} 2〉c〉 <ls>MBH. 1,123,6</ls>. <ls>HARIV. 3248.</ls> <ls n="HARIV.">3317</ls>.
 <LEND>
 <L>7327<pc>1-085-c<k1>aBijiti<k2>aBi/jiti
 {#aBi/jiti#}¦ <lex>f.</lex> {%Sieg, Erkämpfung%}.
@@ -30080,7 +30080,7 @@
 <div n="2">— a〉 {%nicht träge, munter%}.
 <div n="2">— b〉 {%reichlich%} <ls>Spr. 6757</ls>. <ls>RĀJAT. 1,24</ls>. <lex>n.</lex> {%Vieles, Grosses%} <ls>Spr. 2294</ls>.
 <div n="2">— c〉 {%klug%} <ls>LA. 88,5</ls>.
-<div n="1">— 2〉 <lex>Adv.</lex> {#amandam#} und {#amanda˚#} {%heftig, stark%} <ls>BHAṬṬ. 11,11. 2,31</ls>. <ls>ŚRUT. 22</ls>.
+<div n="1">— 2〉 <lex>Adv.</lex> {#amandam#} und {#amanda˚#} {%heftig, stark%} <ls>BHAṬṬ. 11,11.</ls> <ls n="BHAṬṬ.">2,31</ls>. <ls>ŚRUT. 22</ls>.
 <div n="1">— 3〉 *<lex>m.</lex> {%Baum%}.
 <LEND>
 <L>8106<pc>1-095-a<k1>amandatA<k2>amandatA
@@ -31076,7 +31076,7 @@
 <div n="1">— 4〉 <lex>n.</lex>
 <div n="2">— a〉 {%Gesammtheit der Unsterblichen%}.
 <div n="2">— b〉 {%Welt der Unsterblichkeit, das ewige Reich%}.
-<div n="2">— c〉 {%das Nichtwegsterben%} <ls>ṚV. 1,159,2. 7,57,6</ls>.
+<div n="2">— c〉 {%das Nichtwegsterben%} <ls>ṚV. 1,159,2.</ls> <ls n="ṚV.">7,57,6</ls>.
 <div n="2">— d〉 {%Unsterblichkeit%}.
 <div n="2">— e〉 {%die letzte Befreiung%}.
 <div n="2">— f〉 {%Unsterblichkeitstrank,%} <gk>ἀμβροσία</gk>, {%Nektar%}. Häufig so <ab>v. a.</ab> {%der Gipfel aller Genüsse%}.
@@ -32847,7 +32847,7 @@
 <div n="2">— d〉 {%nicht beigefügt, fehlend, zu ergänzen%} <ls>H. an. 7,34</ls>. <ls>MED. avy. 48</ls>.
 <div n="2">— e〉 {%nicht angestellt%} <ls>R. 3,37,7</ls>. <ls n="R. 3,37,">10</ls>. <ls n="R. 3,">41,2</ls>.
 <div n="2">— f〉 {%nicht hängend an%} (<ab>Loc.</ab>) <ls>Spr. 1224</ls> <ab>v. l.</ab>
-<div n="2">— g〉 {%unandächtig, nicht gesammelt, nicht ganz bei einer Sache seiend%} <ls>BHAG. 2,66. 18,28</ls>. <ls>R. 4,31,4</ls>.
+<div n="2">— g〉 {%unandächtig, nicht gesammelt, nicht ganz bei einer Sache seiend%} <ls>BHAG. 2,66.</ls> <ls n="BHAG.">18,28</ls>. <ls>R. 4,31,4</ls>.
 <div n="2">— h〉 {%unverständig%} <ls>BHĀG. P. 10,83,11</ls>.
 <div n="2">— i〉 {%nicht am Platze seiend, unangemessen, ungehörig, unpassend%} <ls n="Chr.">117,2</ls>. <ls n="Chr. 117,">9</ls>. {#˚budDi#} <lex>Adj.</lex> {%nicht die gehörige Einsicht habend zu%} (<ab>Loc.</ab>) <ls>R. 3,37,23</ls>.
 <div n="1">— 2〉 <lex>n.</lex> {%eine unangemessene Metapher%} <ls n="Chr.">252,4</ls>.
@@ -33608,7 +33608,7 @@
 <div n="1">— 2〉 <lex>Adj.</lex> {%geduldig%} <ls>ṚV. 10,92,4. 5</ls>.
 <LEND>
 <L>9013<pc>1-105-b<k1>aramati<k2>ara/mati<h>2
-<hom>2.</hom> {#ara/mati#} (<ls>ṚV. 2,38,4. 8,31,12</ls>) und {#ara/mamARa#}¦ <lex>Adj.</lex> {%nicht rastend%}.
+<hom>2.</hom> {#ara/mati#} (<ls>ṚV. 2,38,4.</ls> <ls n="ṚV.">8,31,12</ls>) und {#ara/mamARa#}¦ <lex>Adj.</lex> {%nicht rastend%}.
 <LEND>
 <L>9013.1<pc>1-105-b<k1>aramamARa<k2>ara/mamARa
 {{Lbody=9013}}
@@ -33853,7 +33853,7 @@
 <LEND>
 <L>9075<pc>1-106-a<k1>ari<k2>ari/<h>2
 <hom>2.</hom> {#ari/#} (auch {#a/ri#} <ls>AV.</ls>)¦
-<div n="1">— 1〉 <lex>Adj.</lex> {%feindlich, missgünstig%} <ls>ṚV. 6,13,5. 10,42,1</ls>.
+<div n="1">— 1〉 <lex>Adj.</lex> {%feindlich, missgünstig%} <ls>ṚV. 6,13,5.</ls> <ls n="ṚV.">10,42,1</ls>.
 <div n="1">— 2〉 <lex>m.</lex>
 <div n="2">— a〉 {%Feind%}.
 <div n="2">— b〉 {%Feind%} in <ab>astrol.</ab> Sinne. {#˚gfha#} und {#˚Ba#} <lex>n.</lex> {%das Haus eines feindlichen Planeten%}.
@@ -41637,7 +41637,7 @@
 {#avipra/#}¦ <lex>Adj.</lex> {%nicht begeistert%}.
 <LEND>
 <L>11055<pc>1-130-a<k1>aviprakfzwa<k2>aviprakfzwa
-{#aviprakfzwa#}¦ <lex>Adj.</lex> {%nicht weit von einander entfernt, nahe stehend%} <ls>P. 2,4,5. 5,4,20</ls>.
+{#aviprakfzwa#}¦ <lex>Adj.</lex> {%nicht weit von einander entfernt, nahe stehend%} <ls>P. 2,4,5.</ls> <ls n="P.">5,4,20</ls>.
 <LEND>
 <L>11056<pc>1-130-a<k1>aviprakramaRa<k2>aviprakramaRa
 {#aviprakramaRa#}¦ <lex>n.</lex> {%das Sichnichtentfernen%} <ls>ĀPAST.</ls>
@@ -53071,7 +53071,7 @@
 {#AtapavAraRa#}¦ <lex>n.</lex> {%Sonnenschirm%}.
 <LEND>
 <L>14061<pc>1-166-b<k1>Atapas<k2>Ata/pas
-{#Ata/pas#}¦ <ab>Abl.</ab> <ab>Inf.</ab> (abhängig von {#var#} {%wehren%}) {%zu brennen, — versengen%} <ls>ṚV. 5,73,5. 8,62,8</ls>.
+{#Ata/pas#}¦ <ab>Abl.</ab> <ab>Inf.</ab> (abhängig von {#var#} {%wehren%}) {%zu brennen, — versengen%} <ls>ṚV. 5,73,5.</ls> <ls n="ṚV.">8,62,8</ls>.
 <LEND>
 <L>14062<pc>1-166-b<k1>AtapAtyaya<k2>AtapAtyaya
 {#AtapAtyaya#}¦ <lex>m.</lex> {%Schwund der Tageshitze, abendliche Kühle%} <ls>RAGH. 1,52</ls>.
@@ -56348,7 +56348,7 @@
 {{Lbody=14898}}
 <LEND>
 <L>14899<pc>1-176-c<k1>Apas<k2>A/pas<h>1
-<hom>1.</hom> {#A/pas#}¦ <lex>n.</lex> {%ein frommes Werk%} <ls>ṚV. 1,178,1. 4,38,4</ls>.
+<hom>1.</hom> {#A/pas#}¦ <lex>n.</lex> {%ein frommes Werk%} <ls>ṚV. 1,178,1.</ls> <ls n="ṚV.">4,38,4</ls>.
 <LEND>
 <L>14900<pc>1-176-c<k1>Apas<k2>*Apas<h>2
 <hom>2.</hom> *{#Apas#}¦ <lex>n.</lex> {%Wasser%}.
@@ -58237,7 +58237,7 @@
 <div n="1">— 1〉 <lex>n.</lex>
 <div n="2">— a〉 {%Leben, Lebenskraft, Lebensdauer, Menschenalter, langes Leben%}.
 <div n="2">— b〉 {%lebendige Kraft%}.
-<div n="2">— c〉 {%Welt%} <ls>ṚV. 2,28,5. 7,90,6</ls>.
+<div n="2">— c〉 {%Welt%} <ls>ṚV. 2,28,5.</ls> <ls n="ṚV.">7,90,6</ls>.
 <div n="2">— d〉 {%Lebenselement%} <ls n="Chr.">217,3</ls> (in einer Etymologie).
 <div n="2">— e〉 {%eine <ab>best.</ab> Begehung%}. Auch <lex>m.</lex>
 <div n="2">— f〉 {#agneH#} und {#navastoBam#} Namen von <is>Sāman</is>.
@@ -58255,7 +58255,7 @@
 {#Ayoga#}¦ <lex>m.</lex>
 <div n="1">— 1〉 {%Gespann%}.
 <div n="1">— 2〉 *{%das bei Etwas Angestelltsein, Beschäftigung%}.
-<div n="1">— 3〉 {%Schmuck, Zierat%} <ls>R. 2,3,18</ls>. ({#mAlyayogyAH#} <ls>R. ed. Bomb.</ls>). <ls>HARIV. 4501. 4503. 4507</ls>. {%Berühmtheit%} <ab>Comm.</ab>
+<div n="1">— 3〉 {%Schmuck, Zierat%} <ls>R. 2,3,18</ls>. ({#mAlyayogyAH#} <ls>R. ed. Bomb.</ls>). <ls>HARIV. 4501.</ls> <ls n="HARIV.">4503.</ls> <ls n="HARIV.">4507</ls>. {%Berühmtheit%} <ab>Comm.</ab>
 <div n="1">— 4〉 {%Schwarm%}. {#BramarAyoga#} {%Bienenschwarm%} <ls>R. 5,17,5</ls>.
 <div n="1">— 5〉 *{%Darbringung von Wohlgerüchen und Kränzen%}.
 <div n="1">— 6〉 {%Ufer%}.
@@ -60708,7 +60708,7 @@
 {#Avf/t#}¦ <lex>f.</lex>
 <div n="1">— 1〉 {%das Sichherwenden, Einkehr%}.
 <div n="1">— 2〉 {%Wendung des Ganges, — Weges, Lauf, Gang, Richtung%}.
-<div n="1">— 3〉 {%Wendung einer Handlung, Vorgang, Folge von Verrichtungen;%} im Ritual {%eine Verrichtung ohne Sprüche%} <ls>ṚV. 9,74,2. 10,130,7</ls>.
+<div n="1">— 3〉 {%Wendung einer Handlung, Vorgang, Folge von Verrichtungen;%} im Ritual {%eine Verrichtung ohne Sprüche%} <ls>ṚV. 9,74,2.</ls> <ls n="ṚV.">10,130,7</ls>.
 <div n="1">— 4〉 {%Hergang, hergebrachte Weise, Weise%}.
 <div n="1">— 5〉 {%Abtheilung%}.
 <LEND>
@@ -62055,7 +62055,7 @@
 {#AsanI#}¦ <lex>Adv.</lex> mit {#kar#} {%zum Sitze machen%} <ls>KĀD. 162,20. fg.</ls>
 <LEND>
 <L>16343<pc>1-194-b<k1>Asant<k2>A/sant
-{#A/sant#}¦ <lex>Adj.</lex> = {#A/sant#} <ls>ṚV. 4,5,14. 5,12,4. 7,104,8</ls>.
+{#A/sant#}¦ <lex>Adj.</lex> = {#A/sant#} <ls>ṚV. 4,5,14.</ls> <ls n="ṚV.">5,12,4.</ls> <ls n="ṚV.">7,104,8</ls>.
 <LEND>
 <L>16344<pc>1-194-b<k1>AsaMtati<k2>AsaMtati
 {#AsaMtati#}¦ <lex>Adv.</lex> {%bis auf die Nachkommenschaft%}.
@@ -67246,8 +67246,8 @@
 <div n="1">— 3〉 {%schleudern, werfen%} (Geschosse, Würfel).
 <div n="1">— 4〉 {%emportreiben, ansetzen%} (Blüthe).
 <div n="1">— 5〉 {%aus sich hervortreten lassen, an den Tag legen%} <ls>KUMĀRAS. 2,6</ls>.
-<div n="1">— 6〉 {%anstimmen, ertönen lassen%} <ls>ṚV. 1,168,8. 8,90,16. 9,72,1</ls>. {%aussprechen, enunciare%}. Ohne Object sprechen <ls>LA. 28,1</ls>. <ab>Pass.</ab> {%angegeben —, genannt werden%} <ls>Chr. 274,10</ls>. {%gelten für%} (<ab>Nom.</ab>) <ls n="Chr.">104,4</ls>.
-<div n="1">— 7〉 {%verschaffen, bewirken, hervorbringen%} <ls>ṚV. 1,48,9. 10,39,2</ls>. <ls>TS. 2,4,10,2</ls>. <ls>SUŚR. 1,128,1</ls>.
+<div n="1">— 6〉 {%anstimmen, ertönen lassen%} <ls>ṚV. 1,168,8.</ls> <ls n="ṚV.">8,90,16.</ls> <ls n="ṚV.">9,72,1</ls>. {%aussprechen, enunciare%}. Ohne Object sprechen <ls>LA. 28,1</ls>. <ab>Pass.</ab> {%angegeben —, genannt werden%} <ls>Chr. 274,10</ls>. {%gelten für%} (<ab>Nom.</ab>) <ls n="Chr.">104,4</ls>.
+<div n="1">— 7〉 {%verschaffen, bewirken, hervorbringen%} <ls>ṚV. 1,48,9.</ls> <ls n="ṚV.">10,39,2</ls>. <ls>TS. 2,4,10,2</ls>. <ls>SUŚR. 1,128,1</ls>.
 <div n="1">— 8〉 {%erregen, steigern, verstärken, vermehren%} <ls>SUŚR. 1,152,15. 2,312,17</ls>. <ls>KUMĀRAS. 4,41</ls>. {#udIritaDI#} <lex>Adj.</lex> {%von aufgewecktem Verstande%}.
 <div n="1">— 9〉 {%Jmd erheben, verherrlichen%} <ls>ṚV. 5,42,3</ls>. <ls>MBH. 3,134,21</ls>.
 <div n="1">— 10〉 {%Jmd beleben, aufregen, höher stimmen%} <ls>ṚV. 1,113,8. 117,24. 8,68,6</ls>. <ls>R. 2,7,9</ls>.
@@ -67278,7 +67278,7 @@
 <div n="p">— Mit {#vi#} {%zerspalten%}.
 <div n="m">— <ab>Caus.</ab> {%zerspalten, zertheilen, theilen%} <ls>ŚAT. BR. 3,3,1,13</ls>.
 <div n="p">— Mit {#sam#}
-<div n="1">— 1〉 {%zusammenfügen, schaffen%} <ls>ṚV. 3,55,20. 4,56,3</ls>
+<div n="1">— 1〉 {%zusammenfügen, schaffen%} <ls>ṚV. 3,55,20.</ls> <ls n="ṚV.">4,56,3</ls>
 <div n="1">— 2〉 {%bewirken, befördern%} <ls>ṚV. 3,31,15</ls>.
 <div n="m">— <ab>Caus.</ab>
 <div n="1">— 1〉 {%zusammenfügen, schaffen, entstehen lassen%}.
@@ -81632,7 +81632,7 @@
 {#UrDva/#}¦
 <div n="1">— 1〉 <lex>Adj.</lex> (<lex>f.</lex> {#A#})
 <div n="2">— a〉 {%aufwärts gehend, nach oben gerichtet, aufrecht, erhoben, oben befindlich%}.
-<div n="2">— b〉 {%aufgerichtet,%} so <ab>v. a.</ab> {%in Gang gebracht%} <ls>ṚV. 7,2,7. 8,45,12</ls>.
+<div n="2">— b〉 {%aufgerichtet,%} so <ab>v. a.</ab> {%in Gang gebracht%} <ls>ṚV. 7,2,7.</ls> <ls n="ṚV.">8,45,12</ls>.
 <div n="1">— 2〉 {#UrDvam, UrDva˚#} <lex>Adv.</lex>
 <div n="2">— a〉 {%aufwärts, nach oben, oben, oberhalb%} (mit <ab>Abl.</ab>). Mit {#gam#} <ab>s.</ab> <ab>v. a.</ab> {%sterben%}. {#aSuRi saMhar#} so <ab>v. a.</ab> {%die Thränen unterdrücken%} <ls n="Chr.">298,27</ls>.
 <div n="2">— b〉 {%in der Folge, weiterhin, hinter, über — hinaus, von — an, nach%} (mit <ab>Abl.</ab>). {#a/ta UrDva/m#} {%von da an, von nun an, hierauf%} {#ita UrGvam#} {%von nun an%} (in einem Buche) <ls n="Chr.">221,7</ls>. <ls n="Chr.">226,25</ls>. {#dehAt#} so <ab>v. a.</ab> {%nach dem Tode%}.
@@ -113908,7 +113908,7 @@
 {#kuBojana#}¦ <lex>n.</lex> {%schlechte Speise, — Nahrung%} <ls>Spr. 1785. fg.</ls> zu <ls n="Spr.">2713</ls>.
 <LEND>
 <L>28760<pc>2-076-c<k1>kuBojya<k2>kuBojya
-{#kuBojya#}¦ <lex>n.</lex> <ab>dass.</ab> <ls>Spr. 1798. 1803</ls>.
+{#kuBojya#}¦ <lex>n.</lex> <ab>dass.</ab> <ls>Spr. 1798.</ls> <ls n="Spr.">1803</ls>.
 <LEND>
 <L>28761<pc>2-076-c<k1>kuBra<k2>kuBra/
 {#kuBra/#}¦ <lex>m.</lex> {%ein <ab>best.</ab> Thier%} <ls>MAITR. S. 2,5,3</ls>.
@@ -125923,7 +125923,7 @@
 <div n="p">— Mit {#vyapa#} {%abtreten, sich entfernen%}.
 <div n="p">— Mit {#aBi#}
 <div n="1">— 1〉 {%hinzutreten, zugehen auf, sich hinbegeben zu, betreten;%} mit <ab>Acc.</ab> oder mit {#prati#}.
-<div n="1">— 2〉 {%überwinden%} <ls>ṚV. 6,49,15. 9,40,1</ls>.
+<div n="1">— 2〉 {%überwinden%} <ls>ṚV. 6,49,15.</ls> <ls n="ṚV.">9,40,1</ls>.
 <div n="1">— 3〉 {%darangehen, anfangen, sich anschicken zu%} (<ab>Dat.</ab> eines <ab>Nom.</ab> act).
 <div n="1">— 4〉 {%hinaufsteigen%} (der Zahl nach).
 <div n="1">— 5〉 {%durchschreiten%} (fehlerhaft für {#ati#}).
@@ -128885,7 +128885,7 @@
 <LEND>
 <L>32358<pc>2-122-b<k1>kzaya<k2>kza/ya<h>1
 <hom>1.</hom> {#kza/ya#}¦
-<div n="1">— 1〉 <lex>Adj.</lex> {%wohnend%} <ls>ṚV. 3,2,13. 8,53,4</ls>.
+<div n="1">— 1〉 <lex>Adj.</lex> {%wohnend%} <ls>ṚV. 3,2,13.</ls> <ls n="ṚV.">8,53,4</ls>.
 <div n="1">— 2〉 <lex>m.</lex> (<ab>adj. Comp.</ab> <lex>f.</lex> {#A#})
 <div n="2">— a〉 {%Wohnung, Wohnsitz, Aufenthalt; Sitz —, Ort des%} <ls>CARAKA. 3,5</ls>. Im Epos häufig von der {%Behausung%} <is>Yama</is>ʼs.
 <div n="2">— b〉 = {#kziti#} {%Stamm, Volk%} <ls>ṚV. 1,123,1</ls>.
@@ -139098,7 +139098,7 @@
 <div n="1">— 1〉 <ab>Med.</ab> (ausnahmsweise auch <ab>Act.</ab>)
 <div n="2">— a〉 {%zusammenkommen, -treffen, zusammenkommen —, sich vereinigen —, sich verbinden mit%} (<ab>Instr.</ab> oder <ab>Instr.</ab> mit {#saha#} oder {#sArDam#}). Von freundlichem, feindlichem und geschlechtlichem {%Zusammenkommen%}. {#kulasaMgata#} so <ab>v. a.</ab> {%ein Bekannter der Familie%} <ls>GAUT. 17,6</ls>.
 <div n="2">— b〉 {%zusammenkommen —, sich einfinden bei%} (<ab>Loc.</ab>).
-<div n="2">— c〉 {%theilhaftig werden,%} mit <ab>Instr.</ab> <ls>ṚV. 5,42,18. 7,81,2</ls>.
+<div n="2">— c〉 {%theilhaftig werden,%} mit <ab>Instr.</ab> <ls>ṚV. 5,42,18.</ls> <ls n="ṚV.">7,81,2</ls>.
 <div n="2">— d〉 {%abscheiden, sterben%}.
 <div n="2">— e〉 {%zusammenpassen, zutreffen, entsprechen%}. {#saMgata#} {%zutreffend, übereinstimmend mit%} (im <ab>Comp.</ab> vorangehend zu <ls>Spr. 1539</ls>).
 <div n="2">— f〉 mit <ab>Acc.</ab>
@@ -139460,7 +139460,7 @@
 <div n="1">— 4〉 {%die Aufmerksamkeit richten —, bedacht sein auf%} (<ab>Dat.</ab>).
 <div n="1">— 5〉 {%bewachen, passen auf%} (<ab>Acc.</ab>).
 <div n="1">— 6〉 {%wach sein,%} so <ab>v. a.</ab> {%fortbrennen%} (von Feuer) <ls>AV. PRĀYAŚC. 1,5</ls>.
-<div n="1">— 7〉 {#jAgfva/Ms#} {%munter, eifrig, unermüdlich%}. Könnte in Stellen wie {{Rv.2,29,2.3,10,9.7,5,1,10, ƒPage2.156-2ƒ 91,1-><ls>ṚV. 2,29,2. 3,10,9. 7,5,1. 10,91,1</ls> [Page2-156-b]||20160118|Jim Funderburk.|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/237|typo, also moved '91,1' as part of the ṚV details}} eher zu <hom>1.</hom> {#gar#} oder <hom>3.</hom> {#jar#} gehören.
+<div n="1">— 7〉 {#jAgfva/Ms#} {%munter, eifrig, unermüdlich%}. Könnte in Stellen wie {{Rv.2,29,2.3,10,9.7,5,1,10, ƒPage2.156-2ƒ 91,1-><ls>ṚV. 2,29,2.</ls> <ls n="ṚV.">3,10,9.</ls> <ls n="ṚV.">7,5,1.</ls> <ls n="ṚV.">10,91,1</ls> [Page2-156-b]||20160118|Jim Funderburk.|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/237|typo, also moved '91,1' as part of the ṚV details}} eher zu <hom>1.</hom> {#gar#} oder <hom>3.</hom> {#jar#} gehören.
 <div n="m">— <ab>Caus.</ab> {#jAgara/yati#} (<lang>ved.</lang> <ab>Aor.</ab> {#a/jIgar, jigfta/m, jigfta/#})
 <div n="1">— 1〉 {%Jmd erwecken, ermuntern, anregen%}.
 <div n="1">— 2〉 {%wach%} —, so <ab>v. a.</ab> {%brennend erhalten%} (Feuer) <ls>AIT. ĀR. 386,10</ls>.
@@ -141237,7 +141237,7 @@
 <hom>1.</hom> √{#gA#}¦, {#ji/gAti#}, *{#jagAti#} (*{#jagAyA/t#}), *{#gA/ti#} (<ls>NAIGH. 2,14</ls>) und *{#gAte#}
 <div n="1">— 1〉 {%kommen%}.
 <div n="1">— 2〉 {%kommen —, hingehen zu oder nach, zugehen auf, sich hinwenden zu;%} mit <ab>Acc.</ab> oder <ab>Loc.</ab>
-<div n="1">— 3〉 {%nachgehen, verfolgen%} <ls>ṚV. 4,3,13. 10,18,4</ls>.
+<div n="1">— 3〉 {%nachgehen, verfolgen%} <ls>ṚV. 4,3,13.</ls> <ls n="ṚV.">10,18,4</ls>.
 <div n="1">— 4〉 {%zu Jmd%} (<ab>Dat.</ab>) {%kommen,%} so <ab>v. a.</ab> {%sich einstellen bei%} <ls>ṚV. 8,45,32</ls>. {%Jmd%} (<ab>Acc.</ab>) {%zukommen%} (von einem Namen).
 <div n="1">— 5〉 in einen Zustand, eine Lage, ein Verhältniss (<ab>Acc.</ab>) {%kommen, theilhaftig werden%}.
 <div n="1">— 6〉 {%aufbrechen, davon —, fortgehen%} <ls>ṚV. 10,108,9</ls>. mit <ab>Abl.</ab> {%woher und%} <ab>Loc.</ab> {%wohin%}.
@@ -149418,7 +149418,7 @@
 <div n="2">— l〉 <ab>N. pr.</ab>
 <div n="3">— α〉 der Gattin <is>Śiva</is>ʼs.
 <div n="3">— β〉 der Gattin <is>Varuṇa</is>ʼs.
-<div n="3">— γ〉 einer <is>Vidyādevī</is> <ls>MBH. 3,231,48</ls>. <ls>HARIV. 12036. 12041</ls>.
+<div n="3">— γ〉 einer <is>Vidyādevī</is> <ls>MBH. 3,231,48</ls>. <ls>HARIV. 12036.</ls> <ls n="HARIV.">12041</ls>.
 <div n="3">— δ〉 verschiedener Frauen.
 <div n="3">— ε〉 verschiedener Flüsse <ls>VP.²</ls>
 <div n="1">— 5〉 [Page2-187-a] *<lex>n.</lex>
@@ -150759,7 +150759,7 @@
 *{#grahAmaya#}¦ <lex>m.</lex> {%Besessenheit%}.
 <LEND>
 <L>37415<pc>2-192-b<k1>grahAya<k2>grahAya
-{#grahAya#}¦ <ab>Absol.</ab> = {#gfhItvA#} <ls>HARIV. 7057. 7099. 7458. 7580. 7640. 7679. 7769. 8106. 8528. 8744</ls>.
+{#grahAya#}¦ <ab>Absol.</ab> = {#gfhItvA#} <ls>HARIV. 7057.</ls> <ls n="HARIV.">7099.</ls> <ls n="HARIV.">7458.</ls> <ls n="HARIV.">7580.</ls> <ls n="HARIV.">7640.</ls> <ls n="HARIV.">7679.</ls> <ls n="HARIV.">7769.</ls> <ls n="HARIV.">8106.</ls> <ls n="HARIV.">8528.</ls> <ls n="HARIV.">8744</ls>.
 <LEND>
 <L>37416<pc>2-192-b<k1>grahArAmakutUhala<k2>grahArAmakutUhala
 {#grahArAmakutUhala#}¦ <lex>n.</lex> Titel eines Werkes.
@@ -157065,7 +157065,7 @@
 <L>38876<pc>2-211-c<k1>cana<k2>cana/
 {#cana/#} ({#ca na/#} <ls>SV.</ls>)¦ <lex>indecl.</lex>
 <div n="1">— 1〉 {%auch nicht, selbst nicht, nicht einmal%}. Steht unmittelbar nach dem Worte, auf welches der Nachdruck gelegt wird, und erscheint in der älteren Sprache oft ohne weitere Negation in dem Satze, während in der späteren Sprache diese niemals fehlt. In der klassischen Sprache nur nach einem <ab>Interr.</ab> mit negativer oder positiver <ab>Bed.</ab>; <ab>s.</ab> <hom>1.</hom> {#ka#} 2〉b〉, {#katama#}, {#katara#} 3〉, {#kaTam#} 8〉, <hom>1.</hom> {#kad#} 7〉, {#kadA#} 6〉, {#kim#} 2〉d〉ι〉, {#kutas#} 9〉 und {#kva#} 5〉c〉.
-<div n="1">— 2〉 {%auch%} <ls>ṚV. 1,139,2. 6,26,7. 8,67,10</ls>.
+<div n="1">— 2〉 {%auch%} <ls>ṚV. 1,139,2.</ls> <ls n="ṚV.">6,26,7.</ls> <ls n="ṚV.">8,67,10</ls>.
 <LEND>
 <L>38876.1<pc>2-211-c<k1>cana<k2>(ca na/)
 {{Lbody=38876}}
@@ -158542,7 +158542,7 @@
 <div n="1">— 2〉 {%sich verhalten wollen%}.
 <div n="1">— 3〉 {%sich zu thun machen wollen mit%} einem Weibe (<ab>Instr.</ab>).
 <div n="m">— <ab>Intens.</ab> {#carcarIti, caYcUryate#} (mit <ab>act.</ab> und <ab>pass.</ab> <ab>Bed.</ab>), {#caYcUryant#}, *{#caYcurIti#}, *{#caYcUrti#} {%sich schnell-, sich wiederholt bewegen, herumstreichen, durchstreichen%} (mit <ab>Acc.</ab>), {%herumstreichen in%} (<ab>Loc.</ab>) <ls>KĀRAṆḌ. 53,1</ls>. Nach den Grammatikern einen Tadel involvirend.
-<div n="p">— Mit {#acCa#} {%hinwandern zu%} (<ab>Acc.</ab>) <ls>ṚV. 3,57,3. 8,49,2. 9,1,5</ls>.
+<div n="p">— Mit {#acCa#} {%hinwandern zu%} (<ab>Acc.</ab>) <ls>ṚV. 3,57,3.</ls> <ls n="ṚV.">8,49,2.</ls> <ls n="ṚV.">9,1,5</ls>.
 <div n="p">— Mit {#ati#}
 <div n="1">— 1〉 {%entgehen, entwischen%}.
 <div n="1">— 2〉 {%vorübergehen bei%} (<ab>Acc.</ab>)
@@ -161956,7 +161956,7 @@
 {#citra/#}¦
 <div n="1">— 1〉 <lex>Adj.</lex> (<lex>f.</lex> {#A/#})
 <div n="2">— a〉 {%augenfällig, sichtbar, ausgezeichnet%}.
-<div n="2">— b〉 {%hell, licht, hellfarbig%}. {#˚m#} <lex>Adv.</lex> <ls>ṚV. 1,71,1. 6,65,2</ls>.
+<div n="2">— b〉 {%hell, licht, hellfarbig%}. {#˚m#} <lex>Adv.</lex> <ls>ṚV. 1,71,1.</ls> <ls n="ṚV.">6,65,2</ls>.
 <div n="2">— c〉 {%hell, vernehmlich%} (von Tönen). [Page2-228-b]
 <div n="2">— d〉 {%verschiedenfarbig, bunt, scheckig%}. Das, was die Verschiedenfarbigkeit bildet, im <ab>Instr.</ab> oder im <ab>Comp.</ab> vorangehend.
 <div n="2">— e〉 {%bewegt%} (vom Meere).
@@ -168613,7 +168613,7 @@
 <div n="2">— a〉 {%geboren, — von%} (<ab>Loc.</ab>), {%erzeugt von%} (<ab>Instr.</ab> oder <ab>Abl.</ab>), — {%mit%} (<ab>Loc.</ab>), {%neugeboren, gewachsen, entstanden, — aus%} (<ab>Abl.</ab>), {%zum Vorschein gekommen%}. Am Ende eines <ab>Comp.</ab>
 <div n="3">— α〉 {%geboren vor%} so und so langer Zeit, so und so {%alt%}.
 <div n="3">— β〉 {%entstanden —, sich zeigend an%}.
-<div n="2">— b〉 {%geboren —, von Natur bestimmt zu%} (<ab>Dat.</ab>) <ls>ṚV. 4,20,6. 9,94,4</ls>.
+<div n="2">— b〉 {%geboren —, von Natur bestimmt zu%} (<ab>Dat.</ab>) <ls>ṚV. 4,20,6.</ls> <ls n="ṚV.">9,94,4</ls>.
 <div n="2">— c〉 {%geworden%}. [Page2-250-a] <lex>n.</lex> <ab>impers.</ab> mit doppeltem <ab>Instr.</ab>
 <div n="2">— d〉 {%geworden —, gereichend zu%} (<ab>Dat.</ab>) <ls>Spr. 2932</ls>.
 <div n="2">— e〉 {%erfolgt, eingetreten, geschehen, verstrichen%} (Zeit <ls>Ind. St. 15,314</ls>).
@@ -175706,7 +175706,7 @@
 <L>43157<pc>2-272-b<k1>juz<k2>juz<h>1
 <hom>1.</hom> √{#juz#}¦, {#juza/ti, juza/te, jo/zati, ju/jozati#}
 <div n="1">— 1〉 {%befriedigt —, günstig —, vergnügt sein%}.
-<div n="1">— 2〉 {%gern haben, lieben, Gefallen finden an, sich einer Sache erfreuen, sich munden lassen, gern hören, geniessen;%} mit <ab>Acc.</ab> oder <ab>Gen.</ab> {#tanva^m#} oder {#tanva^s#} {%sich erfreuen%} <ls>ṚV. 3,1,1. 10,8,3</ls>. {#ju/zwa#} und {#juzwa/#} {%beliebt, erwünscht, wohlgefällig, gewohnt;%} mit <ab>Dat.</ab>, <ab>Gen.</ab> oder <ab>Instr.</ab> {#ju/zwatara#} und {#ju/zwatama#}.
+<div n="1">— 2〉 {%gern haben, lieben, Gefallen finden an, sich einer Sache erfreuen, sich munden lassen, gern hören, geniessen;%} mit <ab>Acc.</ab> oder <ab>Gen.</ab> {#tanva^m#} oder {#tanva^s#} {%sich erfreuen%} <ls>ṚV. 3,1,1.</ls> <ls n="ṚV.">10,8,3</ls>. {#ju/zwa#} und {#juzwa/#} {%beliebt, erwünscht, wohlgefällig, gewohnt;%} mit <ab>Dat.</ab>, <ab>Gen.</ab> oder <ab>Instr.</ab> {#ju/zwatara#} und {#ju/zwatama#}.
 <div n="1">— 3〉 {%Jmd%} (<ab>Loc.</ab>) {%Etwas%} (<ab>Acc.</ab>) {%gern erweisen%}.
 <div n="1">— 4〉 {%Belieben haben —, sich entschliessen zu%} (<ab>Dat.</ab>, <ab>Insbes.</ab> <ab>Infin.</ab> auf {#DyE#}).
 <div n="1">— 5〉 {%Jmd%} (<ab>Loc.</ab>) {%gefallen%}.
@@ -183869,7 +183869,7 @@
 *{#taruSAyin#}¦ <lex>m.</lex> {%Vogel%}.
 <LEND>
 <L>44879<pc>3-016-b<k1>taruz<k2>taruz
-√{#taruz#}¦, {#ta/ruzati, ˚te#} {%überwinden, besiegen%} <ls>ṚV. 1,132,5. 7,48,2</ls>.
+√{#taruz#}¦, {#ta/ruzati, ˚te#} {%überwinden, besiegen%} <ls>ṚV. 1,132,5.</ls> <ls n="ṚV.">7,48,2</ls>.
 <div n="p">— Mit {#A#} {%hinübergelangen über, durchziehen%} <ls>ṚV. 5,59,1</ls>.
 <LEND>
 <L>44880<pc>3-016-b<k1>taruza<k2>ta/ruza
@@ -187118,7 +187118,7 @@
 {#tAvakIna#}¦ <lex>Adj.</lex> <ab>dass.</ab>
 <LEND>
 <L>45605<pc>3-026-b<k1>tAvacCata<k2>tAvacCata
-{#tAvacCata#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#I#}) {%eben so viele Hunderte umfassend%} <ls>M. 1,69</ls>. <ls>MBH. 3,188,23</ls>. <ls>HARIV. 511. 11309</ls>.
+{#tAvacCata#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#I#}) {%eben so viele Hunderte umfassend%} <ls>M. 1,69</ls>. <ls>MBH. 3,188,23</ls>. <ls>HARIV. 511.</ls> <ls n="HARIV.">11309</ls>.
 <LEND>
 <L>45606<pc>3-026-b<k1>tAvacCas<k2>tAvacCa/s
 {#tAvacCa/s#}¦ <lex>Adv.</lex> {%so vielfach%}.
@@ -192252,7 +192252,7 @@
 <div n="1">— 13〉 *{%frische Butter%}.
 <div n="1">— 14〉 *{%Gold%} <ls>RĀJAN. 13,9</ls>.
 <div n="1">— 15〉 mystische <ab>Bez.</ab> {%des lautes%} {#ra#}.
-<div n="1">— 16〉 {#te/jase#} <ab>Dat.</ab> <ab>Inf.</ab> zu {#tij#} <ls>ṚV. 1,55,1. 3,2,10</ls>.
+<div n="1">— 16〉 {#te/jase#} <ab>Dat.</ab> <ab>Inf.</ab> zu {#tij#} <ls>ṚV. 1,55,1.</ls> <ls n="ṚV.">3,2,10</ls>.
 <LEND>
 <L>46871<pc>3-042-b<k1>tejasa<k2>˚tejasa
 {#˚tejasa#}¦ <lex>n.</lex> = {#tejas#} 7〉 oder 8〉.
@@ -198695,7 +198695,7 @@
 <hom>1.</hom> {#dakziRA#}¦ <lex>f.</lex> <ab>s. u.</ab> {#dakziRa#}.
 <LEND>
 <L>48456<pc>3-062-c<k1>dakziRA<k2>dakziRA/<h>2
-<hom>2.</hom> {#dakziRA/#} ({#da/kziRA#} <ls>AV. 18,1,42. 19,13,9</ls>)¦ <lex>Adv.</lex> mit <ab>Abl.</ab>
+<hom>2.</hom> {#dakziRA/#} ({#da/kziRA#} <ls>AV. 18,1,42.</ls> <ls n="AV.">19,13,9</ls>)¦ <lex>Adv.</lex> mit <ab>Abl.</ab>
 <div n="1">— 1〉 {%rechts%}.
 <div n="1">— 2〉 {%südlich%}.
 <LEND>
@@ -199679,7 +199679,7 @@
 <LEND>
 <L>48701<pc>3-066-a<k1>dattavara<k2>dattavara
 {#dattavara#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#})
-<div n="1">— 1〉 {%dem von Jmd%} (im <ab>Comp.</ab> vorangehend) {%gewährt worden ist sich Etwas zu erbitten%} <ls>HARIV. 8652. 8657</ls>.
+<div n="1">— 1〉 {%dem von Jmd%} (im <ab>Comp.</ab> vorangehend) {%gewährt worden ist sich Etwas zu erbitten%} <ls>HARIV. 8652.</ls> <ls n="HARIV.">8657</ls>.
 <div n="1">— 2〉 {%in Folge eines ausgesprochenen Wunsches als Geschenk gewährt%}.
 <LEND>
 <L>48702<pc>3-066-a<k1>dattaSatru<k2>dattaSatru
@@ -212560,7 +212560,7 @@
 <div n="p">— Mit {#vi — pra#} (durch das Verbum <ab>fin.</ab> getrennt) <ab>Act.</ab> {%aussaugen, vollständig ausziehen%}.
 <div n="p">— Mit {#prati#}
 <div n="1">— 1〉 <ab>Act.</ab> {%hinzumelken%}.
-<div n="1">— 2〉 <ab>Act.</ab> <ab>Med.</ab> {%hinzumilchen, — spenden%} <ls>ṚV. 2,11,21. 10,133,7</ls>.
+<div n="1">— 2〉 <ab>Act.</ab> <ab>Med.</ab> {%hinzumilchen, — spenden%} <ls>ṚV. 2,11,21.</ls> <ls n="ṚV.">10,133,7</ls>.
 <div n="p">— Mit {#vi#} <ab>Act.</ab> {%ausmelken, leer melken, aussaugen%}.
 <div n="p">— Mit {#sam#}
 <div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab> {%zusammen melken, — saugen, melken%}.
@@ -217591,7 +217591,7 @@
 <div n="1">— 2〉 <lex>f.</lex> {#dohanI#} {%Melkkübel%}.
 <div n="1">— 3〉 <lex>n.</lex>
 <div n="2">— a〉 {%das Melken%}.
-<div n="2">— b〉 {%das Ergebniss der Melkung, das Gemolkene%} <ls>ṚV. 1,144,2. 9,75,3</ls>.
+<div n="2">— b〉 {%das Ergebniss der Melkung, das Gemolkene%} <ls>ṚV. 1,144,2.</ls> <ls n="ṚV.">9,75,3</ls>.
 <div n="2">— c〉 {%das Ergebniss einer Melkung%}.
 <div n="2">— d〉 {%Melkkübel%} <ls>HARIV. 1,455,16</ls>. <ab>Vgl.</ab> {#kAMsya˚#}.
 <LEND>
@@ -218160,7 +218160,7 @@
 {#dyupiRqa#}¦ = {#ahargaRa#} 2〉 <ls>GOLĀDHY. 13,16</ls>.
 <LEND>
 <L>53209<pc>3-126-b<k1>dyuBakta<k2>dyu/Bakta
-{#dyu/Bakta#}¦ <lex>Adj.</lex> {%vom Himmel geschenkt%} <ls>ṚV. 1,73,6. 4,1,18. 7,40,2</ls>.
+{#dyu/Bakta#}¦ <lex>Adj.</lex> {%vom Himmel geschenkt%} <ls>ṚV. 1,73,6.</ls> <ls n="ṚV.">4,1,18.</ls> <ls n="ṚV.">7,40,2</ls>.
 <LEND>
 <L>53210<pc>3-126-b<k1>dyuma<k2>*dyuma
 *{#dyuma#}¦ <lex>Adj.</lex> von <hom>2.</hom> {#dyu#}.
@@ -221071,7 +221071,7 @@
 <LEND>
 <L>53928<pc>3-135-c<k1>dvidala<k2>dvidala
 {#dvidala#}¦
-<div n="1">— 1〉 <lex>Adj.</lex> {%in zwei gespalten%} <ls>Comm. zu GOBH. 1,7,21</ls>. {%gabelförmig%} <ls>HARIV. 15522. 15599</ls>.
+<div n="1">— 1〉 <lex>Adj.</lex> {%in zwei gespalten%} <ls>Comm. zu GOBH. 1,7,21</ls>. {%gabelförmig%} <ls>HARIV. 15522.</ls> <ls n="HARIV.">15599</ls>.
 <div n="1">— 2〉 <lex>m.</lex> oder <lex>n.</lex>
 <div n="2">— a〉 {%Gabel%} <ls>HARIV. 15533</ls>.
 <div n="2">— b〉 wohl {%Hülsenfrucht%} <ls>HEM. YOG. 3,7</ls>.
@@ -222539,7 +222539,7 @@
 {#dvyASrayakoSavftti#}¦ <lex>f.</lex> Titel eines Werkes <ls>BÜHLER, Rep. No. 725</ls>.
 <LEND>
 <L>54328<pc>3-140-a<k1>dvyAsya<k2>(dvyAsya)
-({#dvyAsya#}) {#dvi/Asya#}, {#dvi/Asia#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%zweimäulig%} <ls>AV. 5,19,10. 8,6,22</ls>.
+({#dvyAsya#}) {#dvi/Asya#}, {#dvi/Asia#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%zweimäulig%} <ls>AV. 5,19,10.</ls> <ls n="AV.">8,6,22</ls>.
 <LEND>
 <L>54328.1<pc>3-140-a<k1>dviAsya<k2>dvi/Asya
 {{Lbody=54328}}
@@ -224172,7 +224172,7 @@
 <div n="1">— 2〉 {%Erhalter, Bewahrer%}.
 <LEND>
 <L>54663<pc>3-146-a<k1>Dartari<k2>Darta/ri
-{#Darta/ri#}¦ <ab>Loc.</ab> <ab>Infin.</ab> {%beim Halten, — Bewahren%} <ls>ṚV. 2,23,17. 9,86,42</ls>.
+{#Darta/ri#}¦ <ab>Loc.</ab> <ab>Infin.</ab> {%beim Halten, — Bewahren%} <ls>ṚV. 2,23,17.</ls> <ls n="ṚV.">9,86,42</ls>.
 <LEND>
 <L>54664<pc>3-146-a<k1>Dartavya<k2>*Dartavya
 *{#Dartavya#}¦ <ab>Partic.</ab> <ab>fut.</ab> <ab>pass.</ab> von <hom>1.</hom> {#Dar#}.
@@ -225629,7 +225629,7 @@
 <hom>1.</hom> {#DA#}¦, Präsensstämme: {#da/DA#} (<ab>Act.</ab>), {#da/D#} (<ab>Act.</ab> <ab>Med.</ab>), {#da/Da#} (<ab>Act.</ab> <ab>Med.</ab>) und {#DA/#} (<ab>Act.</ab> <ab>Med.</ab>); <ab>Absol.</ab> {#DitvA/#} (<ls>TS. 7,4,3,1.</ls> <ls n="TS. 7,4,3,">2</ls>) und {#hitvA#}; <ab>Pass.</ab> {#DIya/te, ˚Dita#} ({#Dita#} <ls>HARIV. 7799</ls> verdächtig) und {#hita/#} (<ab>s.</ab> <ab>bes.</ab>).
 <div n="1">— 1〉 {%setzen, legen, stellen, einfügen, einbringen, — in oder auf%} (<ab>Loc.</ab>). {#daRqam#} {%den Stock legen auf,%} so <ab>v. a.</ab> {%Strafe verhängen über%} (<ab>Loc.</ab> oder <ab>Gen.</ab>). {#tatpadavyAM padam#} {%den Fuss auf seinen Weg stellen,%} so <ab>v. a.</ab> {%es ihm nachthun, ihm gleichen%} <ls n="Chr.">251,7</ls>. Meist <ab>Act.</ab>
 <div n="1">— 2〉 {%hinbringen —, hinschaffen zu%} (<ab>Loc.</ab>) {#Are/#} {%weit wegschaffen%} <ls>ṚV. 10,35,4</ls>. Meist <ab>Act.</ab>
-<div n="1">— 3〉 {%Jmd%} an einen Ort oder in einen Zustand {%versetzen, verhelfen zu, bringen in oder zu%} (<ab>Loc.</ab> oder <ab>Dat.</ab>) <ls>ṚV. 2,34,9. 4,17,7</ls>. Meist <ab>Act.</ab>
+<div n="1">— 3〉 {%Jmd%} an einen Ort oder in einen Zustand {%versetzen, verhelfen zu, bringen in oder zu%} (<ab>Loc.</ab> oder <ab>Dat.</ab>) <ls>ṚV. 2,34,9.</ls> <ls n="ṚV.">4,17,7</ls>. Meist <ab>Act.</ab>
 <div n="1">— 4〉 {%richten auf%} (<ab>Dat.</ab> <ls>ṚV. 7,56,19</ls>, oder <ab>Loc.</ab>), {%nach oder an%} (<ab>Loc.</ab>). {#cintAma, matim#} oder {#manas#} {%seine Gedanken richten auf, denken an%} (<ab>Loc.</ab> oder <ab>Dat.</ab>), {%beschliessen%} (mit <ab>Dat.</ab>, <ab>Loc.</ab>, <ab>Acc.</ab> mit {#prati#}, <ab>Infin.</ab>, oder directe Rede mit {#iti#}). Meist <ab>Med.</ab> {#DIyamAna#} (<ab>v. l.</ab> {#vartamAna#}) und {#Dita#} (verdächtig) {%dessen Sinn gerichtet ist auf%} (<ab>Loc.</ab> oder <ab>Dat.</ab>).
 <div n="1">— 5〉 {%Jmd%} (<ab>Dat.</ab>, <ab>Loc.</ab> oder <ab>Gen.</ab>) {%Etwas bestimmen, verleihen, zutheilen, verschaffen, geben, schenken%}. Meist <ab>Act.</ab> <ab>Pass.</ab> {%verliehen werden%} <ab>u. s. w.</ab>, so <ab>v. a.</ab> {%zufallen%} <ls>ṚV. 1,81,3</ls>.
 <div n="1">— 6〉 {%festsetzen, feststellen, anordnen, constituere%}.
@@ -225638,7 +225638,7 @@
 <div n="1">— 9〉 {%halten (in der Hand), fassen, tragen, in sich tragen%} (eine Leibesfrucht).
 <div n="1">— 10〉 ein Kleid, einen Schmuck, Blüthe {%tragen%}.
 <div n="1">— 11〉 {%tragen,%} so <ab>v. a.</ab> {%erhalten, aufrechthalten%}.
-<div n="1">— 12〉 <ab>Med.</ab> {%an sich nehmen, empfangen, erlangen, erhalten%} <ls>ṚV. 4,32,19. 6,67,7</ls>. <ab>insbes.</ab> eine Leibesfrucht {%empfangen, concipere%}. {#a/ntam#} {%ein Ende finden%} <ls>ṚV. 6,29,5</ls>. {#o/kas#} und {#ca/nas#} {%Gefallen finden —, sich erfreuen an%} (<ab>Loc.</ab> oder <ab>Dat.</ab>).
+<div n="1">— 12〉 <ab>Med.</ab> {%an sich nehmen, empfangen, erlangen, erhalten%} <ls>ṚV. 4,32,19.</ls> <ls n="ṚV.">6,67,7</ls>. <ab>insbes.</ab> eine Leibesfrucht {%empfangen, concipere%}. {#a/ntam#} {%ein Ende finden%} <ls>ṚV. 6,29,5</ls>. {#o/kas#} und {#ca/nas#} {%Gefallen finden —, sich erfreuen an%} (<ab>Loc.</ab> oder <ab>Dat.</ab>).
 <div n="1">— 13〉 {%sich zu eigen machen, annehmen,%} so <ab>v. a.</ab> {%an sich zur Erscheinung [Page3-151-c] bringen, zeigen, sich zuziehen, inne haben, besitzen, behaupten%}.
 <div n="1">— 14〉 {#aDAyata#} <ls>MBH. 4,1347</ls> fehlerhaft für {#aDArayat#}.
 <div n="m">— <ab>Caus.</ab> {#DApayati#} vom Simplex nicht zu belegen.
@@ -225662,7 +225662,7 @@
 <div n="p">— Mit {#vyanu#} <ab>Med.</ab> {%entfalten, ausbreiten%}.
 <div n="p">— Mit {#antar#}
 <div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab>
-<div n="2">— a〉 {%hineinlegen in%} (<ab>Loc.</ab>) <ls>ṚV. 1,62,9. 6,44,23. 10,54,6</ls>.
+<div n="2">— a〉 {%hineinlegen in%} (<ab>Loc.</ab>) <ls>ṚV. 1,62,9.</ls> <ls n="ṚV.">6,44,23.</ls> <ls n="ṚV.">10,54,6</ls>.
 <div n="2">— b〉 {%dazwischen legen, — setzen%}.
 <div n="2">— c〉 {%abscheiden, absondern%} <ls>ṚV. 3,38,3</ls>.
 <div n="2">— d〉 {%ausschliessen, beseitigen%}.
@@ -226932,7 +226932,7 @@
 <div n="1">— 5〉 <lex>n.</lex> {#DA/raRa#}
 <div n="2">— a〉 {%das Halten, Tragen%}.
 <div n="2">— b〉 {%das Tragen%} eines Kleidungsstücks, einer Kopftracht <ab>u. s. w.</ab>
-<div n="2">— c〉 {%das Ansichtragen, Ansichhaben, Besitzen%}. <ls>HARIV. 9834. 9839</ls>.
+<div n="2">— c〉 {%das Ansichtragen, Ansichhaben, Besitzen%}. <ls>HARIV. 9834.</ls> <ls n="HARIV.">9839</ls>.
 <div n="2">— d〉 {%das Ansichbehalten, Aufsichbehalten%}.
 <div n="2">— e〉 {%das Beisichbehalten%}.
 <div n="2">— f〉 {%das Insichfassen, Enthalten%}. {#kopa˚#} so <ab>v. a.</ab> {%das Hegen von Groll, Zürnen%}.
@@ -227745,7 +227745,7 @@
 <hom>3.</hom> *√{#DI#}¦, {#DIyate#} ({#ADAre, anAdare#}).
 <LEND>
 <L>55416<pc>3-161-b<k1>DI<k2>DI/<h>4
-<hom>4.</hom> {#DI/#}¦ <lex>f.</lex> für {#dI#} {%Glanz%} <ls>ṚV. 1,143,7. 3,34,5. 6,3,3</ls>.
+<hom>4.</hom> {#DI/#}¦ <lex>f.</lex> für {#dI#} {%Glanz%} <ls>ṚV. 1,143,7.</ls> <ls n="ṚV.">3,34,5.</ls> <ls n="ṚV.">6,3,3</ls>.
 <LEND>
 <L>55417<pc>3-161-b<k1>DIkarman<k2>DIkarman
 {#DIkarman#}¦ <lex>n.</lex> {%das Object der Erkenntniss%}.
@@ -232509,7 +232509,7 @@
 {#nandakiSora#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Gelehrten.
 <LEND>
 <L>56522<pc>3-177-a<k1>nandagopa<k2>nandagopa
-{#nandagopa#}¦ <lex>m.</lex> {%der Kuhhirt%} <is>Nanda</is> <ls>HARIV. 3316. 3328. 3376. 3383. 10236</ls>. {#˚kula#} <lex>n.</lex> {%seine Familie%}. {#˚kule jAtA#} ist <is>Durgā</is> <ls>MBH. 4,6,2</ls>. {#˚kulodBavA#} <ab>desgl.</ab> <ls n="MBH.">6,23,7</ls>.
+{#nandagopa#}¦ <lex>m.</lex> {%der Kuhhirt%} <is>Nanda</is> <ls>HARIV. 3316.</ls> <ls n="HARIV.">3328.</ls> <ls n="HARIV.">3376.</ls> <ls n="HARIV.">3383.</ls> <ls n="HARIV.">10236</ls>. {#˚kula#} <lex>n.</lex> {%seine Familie%}. {#˚kule jAtA#} ist <is>Durgā</is> <ls>MBH. 4,6,2</ls>. {#˚kulodBavA#} <ab>desgl.</ab> <ls n="MBH.">6,23,7</ls>.
 <LEND>
 <L>56523<pc>3-177-a<k1>nandagopakumAra<k2>nandagopakumAra
 {#nandagopakumAra#}¦ <lex>m.</lex> {%der Knabe des Hirten%} <is>Nanda</is>, <ab>Bein.</ab> <is>Kṛṣṇa</is>ʼs <ls>BHĀG. P. 1,8,21</ls>.
@@ -243346,7 +243346,7 @@
 <hom>2.</hom> {#nireka#}¦ <lex>Adj.</lex> {%wobei Eins ausgeschlossen ist%}.
 <LEND>
 <L>59202<pc>3-213-c<k1>niretave<k2>ni/retave
-{#ni/retave#}¦ <ab>Dat.</ab> <ab>Inf.</ab> zu <hom>3.</hom> {#U#} mit {#nis#} <ls>ṚV. 1,37,9. 8,45,30</ls>.
+{#ni/retave#}¦ <ab>Dat.</ab> <ab>Inf.</ab> zu <hom>3.</hom> {#U#} mit {#nis#} <ls>ṚV. 1,37,9.</ls> <ls n="ṚV.">8,45,30</ls>.
 <LEND>
 <L>59203<pc>3-213-c<k1>nirodDavya<k2>nirodDavya
 {#nirodDavya#}¦ <lex>Adj.</lex> {%einzufassen, zu umzäunen%}.
@@ -245362,7 +245362,7 @@
 <LEND>
 <L>59714<pc>3-220-c<k1>nirvyUha<k2>nirvyUha
 {#nirvyUha#}¦
-<div n="1">— 1〉 (*<lex>m.</lex>) <lex>n.</lex> {%Vorsprung, Spitze, Thürmchen%} <ls>HARIV. 2,42,36. 3,131,38</ls>.
+<div n="1">— 1〉 (*<lex>m.</lex>) <lex>n.</lex> {%Vorsprung, Spitze, Thürmchen%} <ls>HARIV. 2,42,36.</ls> <ls n="HARIV.">3,131,38</ls>.
 <div n="1">— 2〉 {%Helm oder ein <ab>best.</ab> Helmzierat%} <ls>MBH. 5,19,4</ls>. <ls>HARIV. 1,20,21</ls>.
 <div n="1">— 3〉 *<lex>m.</lex> {%ein Pflock in der Wand zum Anhängen von Sachen%}.
 <div n="1">— 4〉 (*<lex>m.</lex>) <lex>n.</lex> {%Thor%} <ls>HARIV. 2,35,47</ls>.
@@ -262106,7 +262106,7 @@
 {#parARutti#}¦ <lex>f.</lex> {%Abtreibung, Vertreibung%}.
 <LEND>
 <L>63499<pc>4-034-b<k1>parARude<k2>parARu/de
-{#parARu/de#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#nud#} mit {#parA#} <ls>ṚV. 1,39,2. 8,14,9</ls>.
+{#parARu/de#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#nud#} mit {#parA#} <ls>ṚV. 1,39,2.</ls> <ls n="ṚV.">8,14,9</ls>.
 <LEND>
 <L>63500<pc>4-034-b<k1>parAtaMsa<k2>parAtaMsa
 {#parAtaMsa#}¦ in {#a˚#} (<ls>Nachtr. 3</ls>).
@@ -263482,7 +263482,7 @@
 <div n="1">— 4〉 {%umzusetzen in, zu vertauschen mit%} (<ab>Instr.</ab> eines <ab>Nom. abstr.</ab>). <ls>SĀY. zu AIT. BR. 1,28,16</ls>. <ls>GOVINDĀN. S. 615</ls>.
 <LEND>
 <L>63836<pc>4-039-b<k1>paritaMsayaDyE<k2>paritaMsaya/DyE
-{#paritaMsaya/DyE#}¦ <ab>Dat.</ab> <ab>Inf.</ab> zu {#taMs#} mit {#pari#} <ab>Caus.</ab> <ls>ṚV. 1,173,7. 6,22,7</ls>.
+{#paritaMsaya/DyE#}¦ <ab>Dat.</ab> <ab>Inf.</ab> zu {#taMs#} mit {#pari#} <ab>Caus.</ab> <ls>ṚV. 1,173,7.</ls> <ls n="ṚV.">6,22,7</ls>.
 <LEND>
 <L>63837<pc>4-039-b<k1>paritakana<k2>*paritakana
 *{#paritakana#}¦ <lex>n.</lex> {%das Umherlaufen%}.
@@ -264227,7 +264227,7 @@
 {#paribarhavant#}¦ <lex>Adj.</lex> {%mit dem gehörigen Geräthe versehen%} (Haus).
 <LEND>
 <L>64031<pc>4-042-a<k1>paribAD<k2>paribA/D
-{#paribA/D#}¦ <lex>f.</lex> {%Belästiger, Peiniger%}. Mit <ls>GRASSMANN</ls> auch <ls>ṚV. 8,45,40. 9,105,6</ls>. {#paribA/DaH#} <ab>st.</ab> {#pa/ribA/DaH#} zu lesen.
+{#paribA/D#}¦ <lex>f.</lex> {%Belästiger, Peiniger%}. Mit <ls>GRASSMANN</ls> auch <ls>ṚV. 8,45,40.</ls> <ls n="ṚV.">9,105,6</ls>. {#paribA/DaH#} <ab>st.</ab> {#pa/ribA/DaH#} zu lesen.
 <LEND>
 <L>64032<pc>4-042-a<k1>paribADa<k2>paribADa
 {#paribADa#}¦
@@ -271636,7 +271636,7 @@
 {#pAdakzepa#}¦ <lex>m.</lex> {%Fusstritt%}.
 <LEND>
 <L>65813<pc>4-067-b<k1>pAdagfhya<k2>pAdagf/hya
-{#pAdagf/hya#}¦ <ab>Absol.</ab> {%am Fusse packend%} <ls>ṚV. 4,18,12. 10,27,4</ls>.
+{#pAdagf/hya#}¦ <ab>Absol.</ab> {%am Fusse packend%} <ls>ṚV. 4,18,12.</ls> <ls n="ṚV.">10,27,4</ls>.
 <LEND>
 <L>65814<pc>4-067-b<k1>pAdagranTi<k2>*pAdagranTi
 *{#pAdagranTi#}¦ <lex>m.</lex> {%Fussknöchel%}.
@@ -274013,7 +274013,7 @@
 <div n="2">— c〉 {%ein <ab>best.</ab>%} <is>Agni</is>.
 <div n="2">— d〉 *{%ein irdenes Geschirr%}.
 <div n="2">— e〉 {%das 19te (53ste) Jahr im 60jährigen Jupitercyclus%}.
-<div n="2">— f〉 <ab>Metron.</ab> <ab>Pl.</ab> auch als Name eines zu den <is>Kauśika</is> gezählten Geschlechts <ls>HARIV. 1464. 1771</ls>.
+<div n="2">— f〉 <ab>Metron.</ab> <ab>Pl.</ab> auch als Name eines zu den <is>Kauśika</is> gezählten Geschlechts <ls>HARIV. 1464.</ls> <ls n="HARIV.">1771</ls>.
 <div n="1">— 3〉 <lex>f.</lex> {#pArTivI#} <ab>Metron.</ab>
 <div n="2">— a〉 der <is>Sītā</is>.
 <div n="2">— b〉 *der <is>Lakṣmī</is>.
@@ -281539,7 +281539,7 @@
 <div n="2">— e〉 {%Mann,%} so <ab>v. a.</ab> {%Held%}.
 <div n="2">— f〉 {#paYca puruzAH#} <ab>Bez.</ab> {%von fünf unter bestimmten Constellationen geborenen fürstlichen Personen, Wundermenschen%}.
 <div n="2">— g〉 <ab>Pl.</ab> <ab>Bez.</ab> {%der Brahmanen in%} <is>Krauñcadvīpa</is>.
-<div n="2">— h〉 viel leicht {%ein <ab>best.</ab> Thier%} <ls>AV. 6,38,4. 19,49,4</ls>. <ab>Vgl.</ab> <ls>TBR. 2,7,2,1</ls>.
+<div n="2">— h〉 viel leicht {%ein <ab>best.</ab> Thier%} <ls>AV. 6,38,4.</ls> <ls n="AV.">19,49,4</ls>. <ab>Vgl.</ab> <ls>TBR. 2,7,2,1</ls>.
 <div n="2">— i〉 *{%ein Kenner des%} <is>Sāṃkhya</is>.
 <div n="2">— k〉 *{%Freund%}.
 <div n="2">— l〉 {%Mann, Person%}. so <ab>v. a.</ab> {%Glied eines Geschlechts, Generation%}.
@@ -281608,7 +281608,7 @@
 {#puruzajAtaka#}¦ <lex>n.</lex> Titel eines Werkes.
 <LEND>
 <L>68241<pc>4-101-a<k1>puruzajIvana<k2>puruzajI/vana
-{#puruzajI/vana#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#I#}) {%Menschen belebend%} <ls>AV. 8,7,4. 19,44,3</ls>.
+{#puruzajI/vana#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#I#}) {%Menschen belebend%} <ls>AV. 8,7,4.</ls> <ls n="AV.">19,44,3</ls>.
 <LEND>
 <L>68242<pc>4-101-a<k1>puruzajYAna<k2>puruzajYAna
 {#puruzajYAna#}¦ {%Menschenkenntniss%}.
@@ -283651,7 +283651,7 @@
 {#puzyalipi#}¦ <lex>f.</lex> <ab>v. l.</ab> für {#puzpalipi#}.
 <LEND>
 <L>68739<pc>4-107-c<k1>puzyase<k2>puzya/se
-{#puzya/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#puz#} <ls>ṚV. 5,50,1. 6,13,5. 7,57,5</ls>.
+{#puzya/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#puz#} <ls>ṚV. 5,50,1.</ls> <ls n="ṚV.">6,13,5.</ls> <ls n="ṚV.">7,57,5</ls>.
 <LEND>
 <L>68740<pc>4-107-c<k1>puzyasnAna<k2>puzyasnAna
 {#puzyasnAna#}¦ <lex>n.</lex> {%eine <ab>best.</ab> zur Zeit, da der Mond im Sternbilde%} <is>Puṣya</is> {%steht, stattfindende Reinigungsceremonie%} <ls>VARĀH. BṚH. S. 48,3.</ls> <ls n="VARĀH. BṚH. S.">54,84.</ls> <ls n="VARĀH. BṚH. S.">78,22</ls>.
@@ -292144,7 +292144,7 @@
 <div n="3">— λ〉 {%nach, gemäss, zu Folge, selon%} <ls>CARAKA. 6,18</ls>. {#mAM prati#} so <ab>v. a.</ab> {%nach meiner Meinung, in meinen Augen%}.
 <div n="3">— μ〉 {%bei, in%} mit dem Nebenbegriff {%der stetigen Wiederholung%}. {#yajYaM prati#} (<ab>vgl.</ab> {#yajYa/M yajYaM pra/ti#} <ls>TS. 1,6,5,1</ls>) {%bei jedem Opfer,%} {#varzaM prati#} {%alljährlich%}.
 <div n="2">— b〉 mit <ab>Abl.</ab>
-<div n="3">— α〉 {%zur Zeit von, um%}. Nur in der Verbindung {#pra/ti va/stoH#} (könnte auch <ab>Gen.</ab> sein) <ls>ṚV. 2,39,3. 10,189,3</ls>.
+<div n="3">— α〉 {%zur Zeit von, um%}. Nur in der Verbindung {#pra/ti va/stoH#} (könnte auch <ab>Gen.</ab> sein) <ls>ṚV. 2,39,3.</ls> <ls n="ṚV.">10,189,3</ls>.
 <div n="3">— β〉 *{%gegenüber,%} so <ab>v. a.</ab> {%von gleicher [Page4-137-b] Macht wie%}. Statt des <ab>Abl.</ab> auch <lex>Adv.</lex> auf {#tas#}.
 <div n="3">— γ〉 *{%für, zum Ersatz von%}.
 <div n="2">— c〉 mit <ab>Gen.</ab>
@@ -295397,7 +295397,7 @@
 <L>71720<pc>4-148-c<k1>pratihita<k2>pra/tihita
 {#pra/tihita#}¦
 <div n="1">— 1〉 <lex>Adj.</lex> <ab>Partic.</ab> von <hom>1.</hom> {#DA#} mit {#prati#}.
-<div n="1">— 2〉 <lex>f.</lex> {#A#} {%ein aufgelegter Pfeil%} <ls>ṚV. 10,103,3</ls>. <ls>AV. 11,2,1. 19,13,4</ls>.
+<div n="1">— 2〉 <lex>f.</lex> {#A#} {%ein aufgelegter Pfeil%} <ls>ṚV. 10,103,3</ls>. <ls>AV. 11,2,1.</ls> <ls n="AV.">19,13,4</ls>.
 <LEND>
 <L>71721<pc>4-148-c<k1>pratihitAyin<k2>pratihitAyi/n
 {#pratihitAyi/n#}¦ <lex>Adj.</lex> {%der den Pfeil aufgelegt hat%}.
@@ -312346,7 +312346,7 @@
 {#banDu/r#}¦ <ls>AV. 3,9,3</ls> vermuthlich falsch.
 <LEND>
 <L>75815<pc>4-208-c<k1>banDura<k2>ba/nDura<h>1
-<hom>1.</hom> {#ba/nDura#}¦ <lex>n.</lex> = {#va/nDura#} <ls>VS. 3,52</ls>. <ls>AV. 3,9,4. 10,4,2</ls>. <ls>MBH. ed. Bomb.</ls>
+<hom>1.</hom> {#ba/nDura#}¦ <lex>n.</lex> = {#va/nDura#} <ls>VS. 3,52</ls>. <ls>AV. 3,9,4.</ls> <ls n="AV.">10,4,2</ls>. <ls>MBH. ed. Bomb.</ls>
 <LEND>
 <L>75816<pc>4-208-c<k1>banDura<k2>banDura<h>2
 <hom>2.</hom> {#banDura#}¦
@@ -315782,7 +315782,7 @@
 <div n="1">— 3〉 {%peinigen, quälen%}.
 <LEND>
 <L>76653<pc>4-220-b<k1>bAD<k2>bA/D<h>2
-<hom>2.</hom> {#bA/D#}¦ <lex>f.</lex> <ls>ṚV. 8,45,10. 9,105,6</ls> fälschlich vom vorangehenden {#pa/ri#} getrennt.
+<hom>2.</hom> {#bA/D#}¦ <lex>f.</lex> <ls>ṚV. 8,45,10.</ls> <ls n="ṚV.">9,105,6</ls> fälschlich vom vorangehenden {#pa/ri#} getrennt.
 <LEND>
 <L>76654<pc>4-220-b<k1>bADa<k2>bADa<h>1
 <hom>1.</hom> {#bADa#}¦
@@ -316667,7 +316667,7 @@
 {#bAsa#}¦ <lex>m.</lex> <ab>N. pr.</ab> <ls>KATHĀS. 45,379</ls> fehlerhaft für {#BAsa#}.
 <LEND>
 <L>76867<pc>4-223-b<k1>bAskala<k2>bAskala
-{#bAskala#}¦ <ls>HARIV. 2288. 14290</ls> fehlerhaft für {#bAzkala#}.
+{#bAskala#}¦ <ls>HARIV. 2288.</ls> <ls n="HARIV.">14290</ls> fehlerhaft für {#bAzkala#}.
 <LEND>
 <L>76868<pc>4-223-b<k1>bAsta<k2>bAsta
 {#bAsta#}¦ <lex>Adj.</lex> {%vom Bock kommend%}.
@@ -318468,7 +318468,7 @@
 <div n="1">— 4〉 {%merken, den Sinn richten —, achten auf%} (<ab>Gen.</ab> oder <ab>Acc.</ab>)
 <div n="1">— 5〉 {%inne —, gewahr werden, erfahren, erkennen, kennen lernen, wissen, erkennen als%} (mit doppeltem <ab>Acc.</ab>).
 <div n="1">— 6〉 {%ansehen —, halten für%} (mit doppeltem <ab>Acc.</ab>).
-<div n="1">— 7〉 {%Jmd bedenken,%} so <ab>v. a.</ab> {%beschenken mit%} (<ab>Instr.</ab>) <ls>ṚV. 4,15,7. 7,21,1</ls>.
+<div n="1">— 7〉 {%Jmd bedenken,%} so <ab>v. a.</ab> {%beschenken mit%} (<ab>Instr.</ab>) <ls>ṚV. 4,15,7.</ls> <ls n="ṚV.">7,21,1</ls>.
 <div n="1">— 8〉 {%erwecken%}.
 <div n="1">— 9〉 {#budDa#}
 <div n="2">— a〉 {%erwacht, zum vollen Bewusstsein gelangt%}.
@@ -319340,7 +319340,7 @@
 <div n="1">— 2〉 <lex>m.</lex>
 <div n="2">— a〉 <ab>N. pr.</ab> eines Liedverfassers.
 <div n="2">— b〉 {%das von ihm verfasste Lied%}.
-<div n="1">— 3〉 <lex>n.</lex> <ab>Pl.</ab> <ab>Loc.</ab>, {%in Himmelshöhen%} <ls>ṚV. 4,36,3. 9,79,1</ls>.
+<div n="1">— 3〉 <lex>n.</lex> <ab>Pl.</ab> <ab>Loc.</ab>, {%in Himmelshöhen%} <ls>ṚV. 4,36,3.</ls> <ls n="ṚV.">9,79,1</ls>.
 <LEND>
 <L>77538<pc>4-232-a<k1>bfhaddiva<k2>bfhaddiva/<h>2
 <hom>2.</hom> {#bfhaddiva/#}¦
@@ -319596,7 +319596,7 @@
 <div n="2">— c〉 <ab>Pl.</ab> <ab>Bez.</ab> {%bestimmter Backsteine%} <ls>ŚULBAS. 3,166</ls>.
 <div n="2">— d〉 {%ein Solanum%}. {#˚dvaya#} <lex>n.</lex> {%zwei Arten desselben%}.
 <div n="2">— e〉 {%ein <ab>best.</ab> Körpertheil an den Seiten zwischen Brust und Wirbelsäule%}.
-<div n="2">— f〉 *<ab>Du.</ab> {%Himmel und Erde%} <ls>GAL.</ls> <ab>Vgl.</ab> <ls>ṚV. 4,56,1. 7,53,1</ls>.
+<div n="2">— f〉 *<ab>Du.</ab> {%Himmel und Erde%} <ls>GAL.</ls> <ab>Vgl.</ab> <ls>ṚV. 4,56,1.</ls> <ls n="ṚV.">7,53,1</ls>.
 <div n="2">— g〉 *{%Rede%}. Geschlossen aus Stellen, wo bei {#vAc#} das Beiwort {#bfhatI#} steht.
 <div n="2">— h〉 *{%Ueberwurf, Mantel%}.
 <div n="2">— i〉 *{%Wasserbehälter%}.
@@ -323255,7 +323255,7 @@
 <div n="2">— q〉 {%Bruch,%} so <ab>v. a.</ab> {%Falte%}.
 <div n="2">— r〉 {%Welle%}. Am Ende eines <ab>adj. Comp.</ab> <lex>f.</lex> {#A#}.
 <div n="2">— s〉 {%Kanal%}.
-<div n="2">— t〉 {#BaNga/#} {%Hanf%} <ls>AV. 8,8,3. 11,6,15</ls>.
+<div n="2">— t〉 {#BaNga/#} {%Hanf%} <ls>AV. 8,8,3.</ls> <ls n="AV.">11,6,15</ls>.
 <div n="2">— u〉 <ab>N. pr.</ab> eines Schlangendämons.
 <div n="1">— 3〉 <lex>f.</lex> {#BaNgA#}
 <div n="2">— a〉 {%Hanf%} <ls>Ind. St. 13,283</ls>.
@@ -324857,7 +324857,7 @@
 <div n="p">— Mit {#nis#} {%herausnehmen aus%} (<ab>Abl.</ab>) — {#nirBfta#} <ls>MBH. 5,1493</ls> fehlerhaft für {#niBfta#}.
 <div n="p">— Mit {#parA#}, {#pa/rABfta#} {%weggenommen, beseitigt, verborgen%}.
 <div n="p">Mit {#pari#}
-<div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab> {%bringen%} <ls>ṚV. 9,52,1. 10,40,6</ls>.
+<div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab> {%bringen%} <ls>ṚV. 9,52,1.</ls> <ls n="ṚV.">10,40,6</ls>.
 <div n="1">— 2〉 <ab>Med.</ab> {%hinfahren%}.
 <div n="1">— 3〉 <ab>Med.</ab> {%verbreiten%}.
 <div n="1">— 4〉 {%umherwandern%} in der ungrammatischen Form {#paribaBrima#} <ls>BHĀG. P.</ls>
@@ -325014,7 +325014,7 @@
 <div n="3">— α〉 <is>Rudra</is>ʼs.
 <div n="3">— β〉 eines <is>Manu</is>.
 <div n="2">— g〉 <ab>N. pr.</ab>
-<div n="3">— α〉 verschiedener Fürsten und auch anderer Manner <ls>ṚV. 5,54,14. 6,16,4. 7,8,4</ls>. <ls>ŚAT. BR. 6,8,1,14.</ls> <ls n="ŚAT. BR.">13,5,4,21</ls>.
+<div n="3">— α〉 verschiedener Fürsten und auch anderer Manner <ls>ṚV. 5,54,14.</ls> <ls n="ṚV.">6,16,4.</ls> <ls n="ṚV.">7,8,4</ls>. <ls>ŚAT. BR. 6,8,1,14.</ls> <ls n="ŚAT. BR.">13,5,4,21</ls>.
 <div n="3">— β〉 <ab>Pl.</ab> eines Stammes, {%der Nachkommen eines%} <is>Bharata</is> <ls>TBR. 1,7,4,2</ls>. <ls>AIT. BR. 2,25</ls>. <ls>ŚAT. BR. 5,4,4,1</ls>. Nach den Lexicographen auch = {#Sabara#}.
 <div n="2">— h〉 {%das von einem%} <is>Bharata</is> {%verfasste Lehrbuch über Schauspielkunst%}.
 <div n="1">— 2〉 <lex>f.</lex> {#BaratA#} <ab>N. pr.</ab> einer <is>Apsaras</is> <ls>VP. 22,82</ls>.
@@ -330362,7 +330362,7 @@
 <div n="m">— <ab>Caus.</ab> {#laGvannapratiBojita#} {%den man neben der Cur leichte Speisen geniessen liess%} <ls>BHĀVAPR. 3,21,38</ls>.
 <div n="p">— Mit {#vi#} in *{#BuktaviBukta#}.
 <div n="p">— Mit {#sam#}
-<div n="1">— 1〉 {%zusammen geniessen, ein gemeinsames Mahl halten%} <ls>AV. 3,10,7. 11,2,31</ls>. <ls>ĀPAST. 2,17,9</ls>. (wohl {#saMBuYjatAM#} zu lesen).
+<div n="1">— 1〉 {%zusammen geniessen, ein gemeinsames Mahl halten%} <ls>AV. 3,10,7.</ls> <ls n="AV.">11,2,31</ls>. <ls>ĀPAST. 2,17,9</ls>. (wohl {#saMBuYjatAM#} zu lesen).
 <div n="1">— 2〉 {%geniessen, fleischlich geniessen%}.
 <div n="1">— 3〉 in der <ab>Astr.</ab> {%durchlaufen%}. {#saMBukta#} <ls>MAṆITTHA</ls> bei <ls>UTPALA zu VARĀH. BṚH. 26 (24),4</ls>.
 <div n="m">— <ab>Caus.</ab> {%Jmd%} (<ab>Acc.</ab>) {%speisen mit%} (<ab>Instr.</ab>).
@@ -336179,7 +336179,7 @@
 <LEND>
 <L>81349<pc>5-001-a<k1>maMhana<k2>maMha/na
 {#maMha/na#}¦ <lex>n.</lex>
-<div n="1">— 1〉 {%Gabe, Geschenk%} <ls>ṚV. 4,1,6. 5,16,4</ls>.
+<div n="1">— 1〉 {%Gabe, Geschenk%} <ls>ṚV. 4,1,6.</ls> <ls n="ṚV.">5,16,4</ls>.
 <div n="1">— 2〉 {#maMha/nA#} <lex>Adv.</lex> {%gern, leicht, bald, prompte,%} {#da/kzasyamaMha/nA#} {%bereitwillig%}.
 <LEND>
 <L>81350<pc>5-001-a<k1>maMhanIya<k2>*maMhanIya
@@ -336438,7 +336438,7 @@
 *{#makkola#}¦ <lex>m.</lex> {%Kreide%}. Nach <ls>UTPALA zu VARĀH. BṚH. S. 28,15</ls> = {#muDA#} {%Kalk%}.
 <LEND>
 <L>81416<pc>5-002-a<k1>makz<k2>ma/kz<h>1
-<hom>1.</hom> {#ma/kz#}¦ = {#ma/kzA#} {%Fliege%} <ls>ṚV. 4,45,4. 7,32,2</ls>.
+<hom>1.</hom> {#ma/kz#}¦ = {#ma/kzA#} {%Fliege%} <ls>ṚV. 4,45,4.</ls> <ls n="ṚV.">7,32,2</ls>.
 <LEND>
 <L>81417<pc>5-002-a<k1>makz<k2>*makz<h>2
 <hom>2.</hom> *√{#makz#}¦ {#makzati#} {#saMGAte#} {#roze#}.
@@ -339234,7 +339234,7 @@
 <L>82080<pc>5-011-b<k1>maTAy<k2>maTAy
 !√{#maTAy#}¦, {#maTAya/ti#}
 <div n="1">— 1〉 Feuer {%durch Reibung erzeugen%} <ls>ṚV. 1,141,3</ls>.
-<div n="1">— 2〉 {%abreissen, ablösen%} (den Kopf) <ls>ṚV. 5,30,8. 6,20,6</ls>.
+<div n="1">— 2〉 {%abreissen, ablösen%} (den Kopf) <ls>ṚV. 5,30,8.</ls> <ls n="ṚV.">6,20,6</ls>.
 <div n="1">— 3〉 {%schütteln%} <ls>AV. 2,30,1</ls>.
 <div n="p">— Mit {#ud#} {%aufrütteln, aufschütteln%} <ls>AV. 20,132,4</ls>.
 <div n="p">— Mit {#pari#} {%ausraufen, abrupfen%} <ls>ṚV. 9,77,2</ls>.
@@ -342219,7 +342219,7 @@
 <div n="p">— Mit {#upa#} {%halten für,%} mit doppeltem <ab>Acc.</ab>
 <div n="m">— <ab>Desid.</ab> in {#upamImAMsA/#}.
 <div n="p">— Mit {#ni#} {%halten für,%} mit doppeltem <ab>Acc.</ab>
-<div n="p">— Mit {#pari#} {%übersehen, hintansetzen, vernachlässigen, vergessen%} <ls>ṚV. 7,93,6. 10,31,2</ls>.
+<div n="p">— Mit {#pari#} {%übersehen, hintansetzen, vernachlässigen, vergessen%} <ls>ṚV. 7,93,6.</ls> <ls n="ṚV.">10,31,2</ls>.
 <div n="p">— Mit {#pra#} {%ersinnen, aussprechen%}.
 <div n="p">— Mit {#aBipra#} {%halten für%} (<ab>Nomin.</ab> mit {#iti#}).
 <div n="p">— Mit {#prati#} {%erwiedern, Jmd Etwas entgegenhalten;%} mit doppelten <ab>Acc.</ab>
@@ -346179,7 +346179,7 @@
 {{Lbody=83682}}
 <LEND>
 <L>83683<pc>5-034-c<k1>martyanivAsin<k2>martyanivAsin
-{#martyanivAsin#}¦ <lex>m.</lex> {%Erdenbewohner%} <ls>HARIV. 7670. 7673</ls>. {#AnartanivAsin#} <ab>v. l.</ab>
+{#martyanivAsin#}¦ <lex>m.</lex> {%Erdenbewohner%} <ls>HARIV. 7670.</ls> <ls n="HARIV.">7673</ls>. {#AnartanivAsin#} <ab>v. l.</ab>
 <LEND>
 <L>83684<pc>5-035-a<k1>martyaBAva<k2>martyaBAva
 {#martyaBAva#}¦ <lex>m.</lex> {%der menschliche Zustand, Menschennatur%}.
@@ -353579,7 +353579,7 @@
 <div n="1">— 3〉 {%sich von Jmd oder Etwas%} (<ab>Acc.</ab>) {%eine Vorstellung machen, sich Etwas%} (auch <ab>Gen.</ab> <ls>BHĀG. P.</ls>) {%denken, — als oder wie%} (<ab>Acc.</ab> mit {#iva#} oder {#yaTA#}; <ls>MBH. 12,51,8</ls> ist {#vayH#} zu {#mGasya#} zu ergänzen). {#anumita#} {%wovon man sich eine Vorstellung gebildet hat, was man sich gedacht hat%}.
 <div n="1">— 4〉 {%aus Etwas%} (<ab>Abl.</ab> oder <ab>Instr.</ab>) {%schliessen auf%} (<ab>Acc.</ab>), {%erschliessen, folgern, schliessen, dass ist%} (mit doppelten <ab>Acc.</ab>). <ab>Praes.</ab> nur in den reduplicirten Formen ({#anumimIran#} <ls>Comm. zu JAIM. 1,3,2</ls>) und {#anuminoti#} (<ab>s. u.</ab> <hom>1.</hom> {#mi#} mit {#anu#}). {#anumita#} {%geschlossen, gefolgert%}.
 <div n="m">— <ab>Caus.</ab> {%bewirken, dass man auf Etwas%} (<ab>Acc.</ab>) {%schliesst, — dass man Etwas folgert, beweisen%} <ls>KĀD. 148,19</ls>.
-<div n="p">— Mit {#apa#} {%abmessen%} <ls>AV. 18,2,40. 19,57,6</ls> (<ab>Conj.</ab>).
+<div n="p">— Mit {#apa#} {%abmessen%} <ls>AV. 18,2,40.</ls> <ls n="AV.">19,57,6</ls> (<ab>Conj.</ab>).
 <div n="p">— Mit {#aBi#} {%darauf messen%} <ls>ĀPAST. ŚR. 12,9,3</ls>.
 <div n="p">— Mit {#ava#} {%abmessen%}.
 <div n="p">— Mit {#ud#}, {#unmita#} {%messend, das Maass von%} (im <ab>Comp.</ab> vorangehend) {%habend%}.
@@ -372881,7 +372881,7 @@
 {#yadaSana#}¦ <lex>Adj.</lex> {%welche Speise geniessend%} <ls>R. 2,103,30</ls>.
 <LEND>
 <L>90161<pc>5-126-a<k1>yadA<k2>yadA/
-{#yadA/#}¦ <ab>Conj.</ab> {%wann, als, wenn%}. Im Demonstrativsatze entsprechen {#A/t#} (<ls>ṚV. 1,115,4. 7,3,2</ls>), {#A/ di/t#} (<ls>ṚV. 1,82,1. 161,4. 163,7</ls> <ab>u. s. w.</ab>), {#a/Ta a/Da#} (<ls>AV. 14,2,20</ls>), {#ta/d#} (<ls>AV. 11,4,5</ls>), {#tadA, tatas, tarhi#} (<ls>BHĀG. P.</ls>) oder einfacher Nachsatz. Häufig ist die Copula zu ergänzen, <ab>insbes.</ab> nach einem <ab>Partic.</ab> auf {#ta#}. {#ya/dE/t#}, {#yadEva (— tadEva)#}, {#yadEva Kalu (— tadA praBftyEva)#}, {#yadA praBfti (— tadA praBfti)#}. {#yadA yadA#} {%quandocumque, so oft%} (— {#tadA tadA#} oder einfach {#tadA#}); das einfache {#yadA#} mit wiederholtem Verbum <ab>fin.</ab> <ab>dass.</ab> {#yadA/ kadA/ ca#} {%so oft;%} {#yadA kadA cit#} {%jederzeit;%} {#yadA tadA#} {%stets%} <ls>NAIṢ. 8,39</ls>.
+{#yadA/#}¦ <ab>Conj.</ab> {%wann, als, wenn%}. Im Demonstrativsatze entsprechen {#A/t#} (<ls>ṚV. 1,115,4.</ls> <ls n="ṚV.">7,3,2</ls>), {#A/ di/t#} (<ls>ṚV. 1,82,1. 161,4. 163,7</ls> <ab>u. s. w.</ab>), {#a/Ta a/Da#} (<ls>AV. 14,2,20</ls>), {#ta/d#} (<ls>AV. 11,4,5</ls>), {#tadA, tatas, tarhi#} (<ls>BHĀG. P.</ls>) oder einfacher Nachsatz. Häufig ist die Copula zu ergänzen, <ab>insbes.</ab> nach einem <ab>Partic.</ab> auf {#ta#}. {#ya/dE/t#}, {#yadEva (— tadEva)#}, {#yadEva Kalu (— tadA praBftyEva)#}, {#yadA praBfti (— tadA praBfti)#}. {#yadA yadA#} {%quandocumque, so oft%} (— {#tadA tadA#} oder einfach {#tadA#}); das einfache {#yadA#} mit wiederholtem Verbum <ab>fin.</ab> <ab>dass.</ab> {#yadA/ kadA/ ca#} {%so oft;%} {#yadA kadA cit#} {%jederzeit;%} {#yadA tadA#} {%stets%} <ls>NAIṢ. 8,39</ls>.
 <LEND>
 <L>90162<pc>5-126-b<k1>yadAtmaka<k2>yadAtmaka
 {#yadAtmaka#}¦ <lex>Adj.</lex> {%wessen Wesen habend%}.
@@ -373714,7 +373714,7 @@
 {#yamaBawa#}¦ <lex>m.</lex> <is>Yama</is>ʼs {%Scherge%} <ls>AGNI-P. 38,35</ls>.
 <LEND>
 <L>90305<pc>5-130-b<k1>yamam<k2>ya/mam
-{#ya/mam#}¦ <ab>Acc.</ab> <ab>Infin.</ab> abhängig von {#Sak#} <ls>ṚV. 1,73,10. 2,5,1. 3,27,3</ls>.
+{#ya/mam#}¦ <ab>Acc.</ab> <ab>Infin.</ab> abhängig von {#Sak#} <ls>ṚV. 1,73,10.</ls> <ls n="ṚV.">2,5,1.</ls> <ls n="ṚV.">3,27,3</ls>.
 <LEND>
 <L>90306<pc>5-130-b<k1>yamamandira<k2>yamamandira
 {#yamamandira#}¦ <lex>n.</lex> <is>Yama</is>ʼs {%Behausung%} <ls>HARIV. 5955</ls>.
@@ -374570,7 +374570,7 @@
 <L>90534<pc>5-133-b<k1>yaSas<k2>yaSa/s<h>2
 <hom>2.</hom> {#yaSa/s#}¦
 <div n="1">— 1〉 <lex>Adj.</lex>
-<div n="2">— a〉 {%ansehnlich, schön, würdig, herrlich%}. <ab>Compar.</ab> {#yaSa/stara#} (<ls>ṚV. 8,2,22. 9,97,3</ls>), <ab>Superl.</ab> {#yaSa/stama#}.
+<div n="2">— a〉 {%ansehnlich, schön, würdig, herrlich%}. <ab>Compar.</ab> {#yaSa/stara#} (<ls>ṚV. 8,2,22.</ls> <ls n="ṚV.">9,97,3</ls>), <ab>Superl.</ab> {#yaSa/stama#}.
 <div n="2">— b〉 {%angesehen, geehrt%}.
 <div n="2">— c〉 {%angenehm, werth%}.
 <div n="1">— 2〉 <lex>m.</lex> <ab>N. pr.</ab> eines Mannes. — {#yaSasA/#} auch fehlerhaft für {#ya/SasA#}.
@@ -374778,7 +374778,7 @@
 {{Lbody=90581}}
 <LEND>
 <L>90582<pc>5-134-a<k1>yazwave<k2>ya/zwave
-{#ya/zwave#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#yaj#} <ls>ṚV. 1,13,6. 4,37,7</ls>.
+{#ya/zwave#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#yaj#} <ls>ṚV. 1,13,6.</ls> <ls n="ṚV.">4,37,7</ls>.
 <LEND>
 <L>90583<pc>5-134-a<k1>yazwavya<k2>yazwavya
 {#yazwavya#}¦
@@ -377364,7 +377364,7 @@
 <div n="1">— 2〉 {%stellen an, anweisen zu, betrauen —, beauftragen mit%} (<ab>Loc.</ab>, {#˚arTAya#} oder {#˚arTam#}). {#saMniyojita#} {%angewiesen, angetrieben%} <ls n="Chr.">68,15</ls>.
 <div n="1">— 3〉 {%zuweisen, bestimmen%}.
 <div n="p">— Mit {#nis#}, {#niryukta#}
-<div n="1">— 1〉 {%hergerichtet, hergestellt, erbaut, errichtet%} <ls>HARIV. 3438. 4528</ls> (<ab>vgl.</ab> <ls n="HARIV.">2,28,6</ls>). <ls n="HARIV.">4530. 4655. 12538</ls>.
+<div n="1">— 1〉 {%hergerichtet, hergestellt, erbaut, errichtet%} <ls>HARIV. 3438.</ls> <ls n="HARIV.">4528</ls> (<ab>vgl.</ab> <ls n="HARIV.">2,28,6</ls>). <ls n="HARIV.">4530.</ls> <ls n="HARIV.">4655.</ls> <ls n="HARIV.">12538</ls>.
 <div n="1">— 2〉 am Ende eines <ab>Comp.</ab> {%gerichtet auf%} <ls>HARIV. 11785</ls>.
 <div n="1">— 3〉 von einer Composition {%im Metrum und Tact beschränkt%} <ls>S. S. S. 138</ls>. <ab>v. l.</ab> {#niyukta#} <ls n="S. S. S.">121</ls>.
 <div n="p">— Mit {#pra#} <ab>Med.</ab>, ausnahmsweise <ab>Act.</ab> {#prayukta#} stets mit <ab>pass.</ab> <ab>Bed.</ab>
@@ -379274,7 +379274,7 @@
 {#yonitva#}¦ <lex>n.</lex> {%das Ursprungsein, Quellesein%} <ls>Comm. zu NYĀYAM. 9,2,6</ls>. Am Ende eines <ab>Comp.</ab> {%das Entstandensein aus, das Gegründetsein auf%}.
 <LEND>
 <L>91519<pc>5-153-b<k1>yoniduzwa<k2>yoniduzwa
-{#yoniduzwa#}¦ <lex>Adj.</lex> {%der sich geschlechtlich vergangen hat%} <ls>HARIV. 7755. 7760</ls> (wo mit der neueren <ab>Ausg.</ab> {#˚duzwastriyAH#} zu lesen ist).
+{#yoniduzwa#}¦ <lex>Adj.</lex> {%der sich geschlechtlich vergangen hat%} <ls>HARIV. 7755.</ls> <ls n="HARIV.">7760</ls> (wo mit der neueren <ab>Ausg.</ab> {#˚duzwastriyAH#} zu lesen ist).
 <LEND>
 <L>91520<pc>5-153-b<k1>yonidevatA<k2>*yonidevatA
 *{#yonidevatA#}¦ <lex>f.</lex> {%das Mondhaus%} <is>Pūrvaphalgunī</is>.
@@ -382469,7 +382469,7 @@
 {#ratijYa#}¦ <lex>Adj.</lex> {%liebestüchtig%} <ls n="Chr.">150,11</ls>.
 <LEND>
 <L>92290<pc>5-163-c<k1>ratitaskara<k2>ratitaskara
-{#ratitaskara#}¦ <lex>m.</lex> {%Einer, der den Liebesgenuss als unerkannter Dieb stiehlt,%} <ls>HARIV. 9963. 9995</ls>.
+{#ratitaskara#}¦ <lex>m.</lex> {%Einer, der den Liebesgenuss als unerkannter Dieb stiehlt,%} <ls>HARIV. 9963.</ls> <ls n="HARIV.">9995</ls>.
 <LEND>
 <L>92291<pc>5-163-c<k1>ratitAla<k2>ratitAla
 {#ratitAla#}¦ <lex>m.</lex> {%ein <ab>best.</ab> Tact%} <ls>S. S. S. 212</ls>.
@@ -383793,7 +383793,7 @@
 {#raTezu#}¦ <lex>m.</lex> {%eine Art Pfeil%}.
 <LEND>
 <L>92642<pc>5-167-c<k1>raTezWa<k2>raTezWa/
-{#raTezWa/#} (<ls>ṚV. 2,17,3. 8,4,13</ls>) und {#˚zWA/#}¦ <lex>Adj.</lex> <ab>Subst.</ab> {%auf dem Wagen stehend, zu <ab n="Wagen">W.</ab> fahrend, Kämpfer zu Wagen%}.
+{#raTezWa/#} (<ls>ṚV. 2,17,3.</ls> <ls n="ṚV.">8,4,13</ls>) und {#˚zWA/#}¦ <lex>Adj.</lex> <ab>Subst.</ab> {%auf dem Wagen stehend, zu <ab n="Wagen">W.</ab> fahrend, Kämpfer zu Wagen%}.
 <LEND>
 <L>92642.1<pc>5-167-c<k1>raTezWA<k2>raTezWA/
 {{Lbody=92642}}
@@ -384091,7 +384091,7 @@
 <div n="p">— Mit {#prati#} {%zuflüstern%}.
 <LEND>
 <L>92705<pc>5-168-c<k1>rapas<k2>ra/pas
-{#ra/pas#}¦ <lex>n.</lex> {%Gebrechen, körperlicher Schaden, Verletzung%}. <ls>ṚV. 1,69,8. 6,31,3</ls> nach <ls>SĀY.</ls> = {#rakzas#}, nach <ls>AUFRECHT</ls>ʼs sicherer Vermuthung (<ls>KUHNʼS Z. 25,601</ls>) ist aber {#vive/r#} {#a/pAMsi#} und {#a/viver#} {#a/pAMsi#} zu trennen.
+{#ra/pas#}¦ <lex>n.</lex> {%Gebrechen, körperlicher Schaden, Verletzung%}. <ls>ṚV. 1,69,8.</ls> <ls n="ṚV.">6,31,3</ls> nach <ls>SĀY.</ls> = {#rakzas#}, nach <ls>AUFRECHT</ls>ʼs sicherer Vermuthung (<ls>KUHNʼS Z. 25,601</ls>) ist aber {#vive/r#} {#a/pAMsi#} und {#a/viver#} {#a/pAMsi#} zu trennen.
 <LEND>
 <L>92706<pc>5-168-c<k1>rapS<k2>rapS
 √{#rapS#}¦, {#rapSate#} (Simplex nur in {#raySa/dUDan#}).
@@ -384663,7 +384663,7 @@
 <div n="1">— 2〉 <lex>m.</lex>
 <div n="2">— a〉 {%Stoff%}.
 <div n="2">— b〉 <ab>N. pr.</ab> eines <is>Āṅgirasa</is>; fehlerhaft für {#raji#}.
-<div n="1">— 3〉 vielleicht <lex>Adj.</lex> {%reich%} <ls>ṚV. 8,31,11. 9,101,7</ls>.
+<div n="1">— 3〉 vielleicht <lex>Adj.</lex> {%reich%} <ls>ṚV. 8,31,11.</ls> <ls n="ṚV.">9,101,7</ls>.
 <LEND>
 <L>92791<pc>5-171-b<k1>rayikva<k2>rayikva
 {#rayikva#}¦ <lex>m.</lex> <ab>N. pr.</ab> = {#rEkva#}.
@@ -384742,7 +384742,7 @@
 <div n="2">— b〉 {%Horizont%}.
 <LEND>
 <L>92808<pc>5-171-c<k1>rarAvan<k2>ra/rAvan
-{#ra/rAvan#}¦ <lex>Adj.</lex> scheinbar <ls>ṚV. 8,39,2. 10,40,7</ls>. Es ist mit <ls>DELBRÜCK.</ls> {#a/rAvan#} anzunehmen und zwar <ls n="ṚV.">8,39,2</ls> in der <ab>Bed.</ab> {%feindselig%} <ls n="ṚV.">10,40,7</ls> in der <ab>Bed.</ab> {%Ross%}.
+{#ra/rAvan#}¦ <lex>Adj.</lex> scheinbar <ls>ṚV. 8,39,2.</ls> <ls n="ṚV.">10,40,7</ls>. Es ist mit <ls>DELBRÜCK.</ls> {#a/rAvan#} anzunehmen und zwar <ls n="ṚV.">8,39,2</ls> in der <ab>Bed.</ab> {%feindselig%} <ls n="ṚV.">10,40,7</ls> in der <ab>Bed.</ab> {%Ross%}.
 <LEND>
 <L>92809<pc>5-171-c<k1>rarP<k2>*rarP
 *√{#rarP#}¦, {#rarPati#} ({#gatO#}).
@@ -387860,7 +387860,7 @@
 {#rAjasUyezwi#}¦ <lex>f.</lex> {%die religiöse Feier der Königsweihe%}.
 <LEND>
 <L>93568<pc>5-181-c<k1>rAjase<k2>rAja/se
-{#rAja/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#rAj#} <ls>ṚV. 8,97,10. 9,80,36</ls>.
+{#rAja/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#rAj#} <ls>ṚV. 8,97,10.</ls> <ls n="ṚV.">9,80,36</ls>.
 <LEND>
 <L>93569<pc>5-181-c<k1>rAjasena<k2>rAjasena
 {#rAjasena#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Mannes <ls>MUDRĀR. 30,11. (53,2)</ls>.
@@ -388439,7 +388439,7 @@
 <div n="2">— b〉 {#indrasya#} {#rAtI#} (<ab>v. l.</ab> {#rAtiH#}) Namen von <is>Sāman</is> <ls>ĀRṢ. BR.</ls>
 <LEND>
 <L>93723<pc>5-183-b<k1>rAtin<k2>rAti/n
-{#rAti/n#}¦ <lex>Adj.</lex> {%Gabe enthaltend, — bringend%} <ls>ṚV. 3,19,2. 4,6,3</ls>.
+{#rAti/n#}¦ <lex>Adj.</lex> {%Gabe enthaltend, — bringend%} <ls>ṚV. 3,19,2.</ls> <ls n="ṚV.">4,6,3</ls>.
 <LEND>
 <L>93724<pc>5-183-b<k1>rAtizAc<k2>rAtizA/c
 {#rAtizA/c#}¦ <lex>Adj.</lex> {%Gunst verleihend, über Gaben verfügend, freigebig;%} auch <ab>Bez.</ab> von {%spendenden Genien%}.
@@ -392433,7 +392433,7 @@
 <L>94602<pc>5-197-b<k1>ruSant<k2>ru/Sant
 {#ru/Sant#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#ru/SatI#})
 <div n="1">— 1〉 {%licht, lichtfarbig, hell, weiss%} <ls>AV. 12,3,54</ls>.
-<div n="1">— 2〉 {%widerwärtig, ungünstig; widerlich, abscheulich%} <ls>AV. 3,28,1. 4,16,6. 14,1,38</ls>. <ls>KAUŚ. 102</ls>. <ls>BHĀG. P. 4,4,17.</ls> <ls n="BHĀG. P.">9,9,24</ls>. <ab>Insbes.</ab> {#ruSatI#} von einer Rede so <ab>v. a.</ab> {%verletzend%} <ls n="BHĀG. P.">6,10,28</ls>; in dieser Verbindung auch {#ruzatI#} (<ls>MBH. 5,75,5</ls> = {#rozavatI#} <ab>Comm.</ab>) und {#uzatI#} geschrieben; <ab>vgl.</ab> <ls>Spr. 3542</ls>. <ls n="Spr.">3646</ls>. <ls n="Spr.">4732</ls>. {#ruzatI#} <ls>HARIV. 7796</ls> könnte {%Böses im Sinne habend gegen%} (<ab>Gen.</ab>) bedeuten.
+<div n="1">— 2〉 {%widerwärtig, ungünstig; widerlich, abscheulich%} <ls>AV. 3,28,1.</ls> <ls n="AV.">4,16,6.</ls> <ls n="AV.">14,1,38</ls>. <ls>KAUŚ. 102</ls>. <ls>BHĀG. P. 4,4,17.</ls> <ls n="BHĀG. P.">9,9,24</ls>. <ab>Insbes.</ab> {#ruSatI#} von einer Rede so <ab>v. a.</ab> {%verletzend%} <ls n="BHĀG. P.">6,10,28</ls>; in dieser Verbindung auch {#ruzatI#} (<ls>MBH. 5,75,5</ls> = {#rozavatI#} <ab>Comm.</ab>) und {#uzatI#} geschrieben; <ab>vgl.</ab> <ls>Spr. 3542</ls>. <ls n="Spr.">3646</ls>. <ls n="Spr.">4732</ls>. {#ruzatI#} <ls>HARIV. 7796</ls> könnte {%Böses im Sinne habend gegen%} (<ab>Gen.</ab>) bedeuten.
 <LEND>
 <L>94603<pc>5-197-b<k1>ruSama<k2>ru/Sama
 {#ru/Sama#} (<ls>SV.</ls> {#ruSa/ma#})¦
@@ -407138,7 +407138,7 @@
 <L>97848<pc>6-013-a<k1>vaDU<k2>vaDU/
 {#vaDU/#}¦ <lex>f.</lex>
 <div n="1">— 1〉 {%Braut, junge Ehefrau, Eheweib; Weib%} <ab>überh.</ab>
-<div n="1">— 2〉 {%das Weibchen eines Thieres%} <ls>ṚV. 5,47,6. 8,19,36</ls>.
+<div n="1">— 2〉 {%das Weibchen eines Thieres%} <ls>ṚV. 5,47,6.</ls> <ls n="ṚV.">8,19,36</ls>.
 <div n="1">— 3〉 {%Schwiegertochter%} (<ls>Spr. 7693</ls>. <ls>HEM. PAR. 2,305</ls>), <ab>überh.</ab> {%die Frau eines jüngeren Verwandten%} <ls>MBH. 12,1,16</ls>.
 <div n="1">— 4〉 *{%<bot>Trigonella corniculata</bot>%}.
 <div n="1">— 5〉 *{%<bot>Echites frutescens</bot>%}.
@@ -412020,7 +412020,7 @@
 <div n="1">— 1〉 {%zersprengen%}.
 <div n="1">— 2〉 {%hinausschwingen oder schleudern%}.
 <div n="1">— 3〉 {%hinausdrängen%}. {#udvartita#} von Augen so <ab>v. a.</ab> {%hervortretend%}.
-<div n="1">— 4〉 {%zerstören, zu Grunde richten%} <ls>MBH. 3,204,27.</ls> <ls n="MBH. 3,">283,15.</ls> <ls n="MBH.">5,48,65</ls>. <ls>HARIV. 10626. 13101</ls>.
+<div n="1">— 4〉 {%zerstören, zu Grunde richten%} <ls>MBH. 3,204,27.</ls> <ls n="MBH. 3,">283,15.</ls> <ls n="MBH.">5,48,65</ls>. <ls>HARIV. 10626.</ls> <ls n="HARIV.">13101</ls>.
 <div n="1">— 5〉 {#padByAmudvartitaH#} {%der mit den Füssen sich Bewegung macht%}.
 <div n="1">— 6〉 {%salben%} <ls>NAIṢ. 6,25</ls>.
 <div n="p">— Mit {#samud#}, {#samudvftta#} {%angeschwollen%} (Meer).
@@ -412490,7 +412490,7 @@
 *{#vartaloha#}¦ <lex>n.</lex> {%damascirter Stahl%} <ls>RĀJAN. 13,35</ls>.
 <LEND>
 <L>98838<pc>6-034-c<k1>vartave<k2>va/rtave
-{#va/rtave#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#var#} <ls>ṚV. 2,25,3. 3,33,4. 8,45,29</ls>.
+{#va/rtave#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#var#} <ls>ṚV. 2,25,3.</ls> <ls n="ṚV.">3,33,4.</ls> <ls n="ṚV.">8,45,29</ls>.
 <LEND>
 <L>98839<pc>6-034-c<k1>vartavya<k2>vartavya
 {#vartavya#}¦ fehlerhaft für {#kartavya#}, {#cartavya#} und {#vartitavya#}. <ab>Vgl.</ab> {#varttavya#}.
@@ -413493,7 +413493,7 @@
 <L>99046<pc>6-038-c<k1>varzita<k2>varzita
 {#varzita#}¦
 <div n="1">— 1〉 <ab>s. u.</ab> <hom>1.</hom> {#varz#} <ab>Caus.</ab>
-<div n="1">— 2〉 <lex>n.</lex> {%Regen%} <ls>HARIV. 266. 12497</ls>. <ab>v. l.</ab> {#varzaRa#}.
+<div n="1">— 2〉 <lex>n.</lex> {%Regen%} <ls>HARIV. 266.</ls> <ls n="HARIV.">12497</ls>. <ab>v. l.</ab> {#varzaRa#}.
 <LEND>
 <L>99047<pc>6-038-c<k1>varzitar<k2>varzitar
 {#varzitar#}¦ <ab>N. ag.</ab> {%Regner%}.
@@ -414761,7 +414761,7 @@
 <div n="m">— <ab>Caus.</ab> {%über Nacht stehen lassen%}.
 <div n="p">— Mit {#pra#}
 <div n="1">— 1〉 {%(für die Nacht seine Wohnung verlassen) verreisen, sich entfernen%}.
-<div n="1">— 2〉 {%verschwinden, aufhören, nicht mehr vorhanden sein%} <ls>HARIV. 2,50,84. 3,2,30</ls>. Von der Sonne so <ab>v. a.</ab> {%nicht mehr scheinen%}.
+<div n="1">— 2〉 {%verschwinden, aufhören, nicht mehr vorhanden sein%} <ls>HARIV. 2,50,84.</ls> <ls n="HARIV.">3,2,30</ls>. Von der Sonne so <ab>v. a.</ab> {%nicht mehr scheinen%}.
 <div n="1">— 3〉 {%verweilten, sich aufhalten%}.
 <div n="1">— 4〉 {%verbannen%}. {#vanavAse#} {%zum Aufenthalt im Walde%}.
 <div n="1">— 5〉 {#prozita#}
@@ -415818,7 +415818,7 @@
 {#vasUmatI#} (metrisch)¦ <lex>Adj.</lex> <lex>f.</lex> {%reich%}.
 <LEND>
 <L>99555<pc>6-047-c<k1>vasUy<k2>vasUy
-!√{#vasUy#}¦ (nur {#vasUyA/t#} und <ab>Partic.</ab> {#vasUya/nt#} <ls>ṚV. 1,130,6. 4,10,15</ls>) {%um Güter —, um Gaben angehen, nach Gaben verlangen%}.
+!√{#vasUy#}¦ (nur {#vasUyA/t#} und <ab>Partic.</ab> {#vasUya/nt#} <ls>ṚV. 1,130,6.</ls> <ls n="ṚV.">4,10,15</ls>) {%um Güter —, um Gaben angehen, nach Gaben verlangen%}.
 <LEND>
 <L>99556<pc>6-047-c<k1>vasUyA<k2>vasUyA/
 {#vasUyA/#}¦ <ab>Instr.</ab> <lex>Adv.</lex> {%mit dem Wunsch nach Gaben%}.
@@ -416310,7 +416310,7 @@
 <div n="1">— 2〉 {%heimführen%} (als Gattin).
 <div n="1">— 3〉 {%eintragen, bezahlen%}.
 <div n="1">— 4〉 {%fortführen, forttreiben%}.
-<div n="1">— 5〉 {%herbeifahren%} (<ab>intrans.</ab>) <ls>ṚV. 4,14,3. 8,54,6</ls>.
+<div n="1">— 5〉 {%herbeifahren%} (<ab>intrans.</ab>) <ls>ṚV. 4,14,3.</ls> <ls n="ṚV.">8,54,6</ls>.
 <div n="1">— 6〉 {%sich ergiessen, fliessen%}.
 <div n="1">— 7〉 {%tragen%}. {#rAjyam#} so <ab>v. a.</ab> {%regieren%}.
 <div n="1">— 8〉 {%an den Tag legen, anwenden%}.
@@ -416929,7 +416929,7 @@
 <LEND>
 <L>99769<pc>6-052-a<k1>vA<k2>vA<h>4
 <hom>4.</hom> {#vA#}¦ Nebenform von <hom>1.</hom> {#van#}. {#˚vAta#} {%begehrt, erwünscht%}.
-<div n="m">— <ab>Desid.</ab> {#vi/vAsati#}, {#˚te#} ({#paricaraRakarman#}) {%herbeiziehen, gewinnen%} <ls>ṚV. 1,74,9. 8,31,7. 9,98,4</ls>.
+<div n="m">— <ab>Desid.</ab> {#vi/vAsati#}, {#˚te#} ({#paricaraRakarman#}) {%herbeiziehen, gewinnen%} <ls>ṚV. 1,74,9.</ls> <ls n="ṚV.">8,31,7.</ls> <ls n="ṚV.">9,98,4</ls>.
 <div n="p">— Mit {#acCa#} <ab>Desid.</ab> <ab>Act.</ab> <ab>dass.</ab> <ls>ṚV. 6,16,12</ls>.
 <div n="p">— Mit {#A#} <ab>Desid.</ab>
 <div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab> {%zu gewinnen —, herbeizuziehen suchen, huldigen, locken%}.
@@ -418209,7 +418209,7 @@
 <L>100100<pc>6-056-c<k1>vAjavant<k2>vA/javant
 {#vA/javant#}¦ <lex>Adj.</lex>
 <div n="1">— 1〉 {%aus Preis, Gut%} <ab>u. s. w.</ab> {%bestehend, damit verbunden%} <ab>u. s. w.</ab>
-<div n="1">— 2〉 {%kräftig%} <ls>ṚV. 1,34,3. 6,60,12</ls>.
+<div n="1">— 2〉 {%kräftig%} <ls>ṚV. 1,34,3.</ls> <ls n="ṚV.">6,60,12</ls>.
 <div n="1">— 3〉 {%aus Rennern —, aus Streitrossen bestehend%} <ab>u. s. w.</ab>
 <div n="1">— 4〉 {%von dem oder den%} <is>Vāja</is> (<is>Ṛbhu</is>) {%begleitet%} <ab>u. s. w.</ab>
 <div n="1">— 5〉 {%mit Speise versehen%}.
@@ -440828,7 +440828,7 @@
 {#vi/zwuti#}¦ <lex>f.</lex> {%Recitationsweise%} (der <is>Stoma</is>).
 <LEND>
 <L>105429<pc>6-136-a<k1>vizwvI<k2>vizwvI/
-{#vizwvI/#}¦ <ab>Absol.</ab> zu <hom>1.</hom> {#viz#} <ls>ṚV. 1,110,4. 3,60,3. 10,94,2</ls>.
+{#vizwvI/#}¦ <ab>Absol.</ab> zu <hom>1.</hom> {#viz#} <ls>ṚV. 1,110,4.</ls> <ls n="ṚV.">3,60,3.</ls> <ls n="ṚV.">10,94,2</ls>.
 <LEND>
 <L>105430<pc>6-136-a<k1>vizWala<k2>*vizWala
 *{#vizWala#}¦ <lex>n.</lex> <ls>P. 8,3,96</ls>.
@@ -442212,7 +442212,7 @@
 {#visravanmiSra/#}¦ <lex>Adj.</lex> {%hervorfliessendes Blut an sich habend%} <ls>ŚAT. BR. 11,2,7,23</ls>. Nach dem <ab>Comm.</ab> = {#BayakampAdimiSra#}.
 <LEND>
 <L>105776<pc>6-140-c<k1>visras<k2>visra/s
-{#visra/s#}¦ {%das Zusammenbrechen%} (im Alter). {#jara/sA visra/sA#}. <ab>Abl.</ab> <ab>Infin.</ab> {#visra/sas#} {%vor dem Zusammenbrechen, -Fallen%} (schützen) <ls>ṚV. 2,39,4. 8,48,5</ls>. {#prAkSarIrasya visrasaH#} {%bevor der Leib zusammenbricht%} <ls>KAṬHOP. 6,4</ls>. {#A visrasaH#} {%bis zur Gebrechlichkeit%} (des Alters) <ls>AIT. BR. 89,20,7</ls>. {#visra/sas#} <ls>AV. 19,34,3</ls>. vielleicht fehlerhaft für {#visru/has#}; <ab>vgl.</ab> <ls>ṚV. 6,7,6</ls>.
+{#visra/s#}¦ {%das Zusammenbrechen%} (im Alter). {#jara/sA visra/sA#}. <ab>Abl.</ab> <ab>Infin.</ab> {#visra/sas#} {%vor dem Zusammenbrechen, -Fallen%} (schützen) <ls>ṚV. 2,39,4.</ls> <ls n="ṚV.">8,48,5</ls>. {#prAkSarIrasya visrasaH#} {%bevor der Leib zusammenbricht%} <ls>KAṬHOP. 6,4</ls>. {#A visrasaH#} {%bis zur Gebrechlichkeit%} (des Alters) <ls>AIT. BR. 89,20,7</ls>. {#visra/sas#} <ls>AV. 19,34,3</ls>. vielleicht fehlerhaft für {#visru/has#}; <ab>vgl.</ab> <ls>ṚV. 6,7,6</ls>.
 <LEND>
 <L>105777<pc>6-140-c<k1>visrasA<k2>visrasA
 {#visrasA#}¦ <lex>f.</lex> {%des gebrechliche Alter%} <ls>BĀLAR. 24,16</ls>. (?).
@@ -446606,7 +446606,7 @@
 {#vfha#}¦ in {#avfha#}.
 <LEND>
 <L>106859<pc>6-155-a<k1>ve<k2>ve/
-{#ve/#}¦ <lex>m.</lex> = <hom>1.</hom> {#vi/#} {%Vogel%}. <ab>Nom.</ab> {#ves#} <ls>ṚV. 1,173,1. 3,54,6. 6,3,5. 9,72,5. 10,33,2</ls>.
+{#ve/#}¦ <lex>m.</lex> = <hom>1.</hom> {#vi/#} {%Vogel%}. <ab>Nom.</ab> {#ves#} <ls>ṚV. 1,173,1.</ls> <ls n="ṚV.">3,54,6.</ls> <ls n="ṚV.">6,3,5.</ls> <ls n="ṚV.">9,72,5.</ls> <ls n="ṚV.">10,33,2</ls>.
 <LEND>
 <L>106860<pc>6-155-a<k1>vekawa<k2>*vekawa
 *{#vekawa#}¦
@@ -452017,7 +452017,7 @@
 <div n="1">— 2〉 <lex>m.</lex> <ab>N. pr.</ab> eines <is>Ṛṣi</is>. Richtig wohl {#voQ#}.
 <LEND>
 <L>108185<pc>6-173-b<k1>voQar<k2>voQa/r
-{#voQa/r#} (<ls>ṚV. 7,71,4</ls>) und {#vo/Qar#} (mit <ab>Acc.</ab> <ls>ṚV. 2,2,35. 9,112,4</ls>)¦ <ab>Nom. ag.</ab>
+{#voQa/r#} (<ls>ṚV. 7,71,4</ls>) und {#vo/Qar#} (mit <ab>Acc.</ab> <ls>ṚV. 2,2,35.</ls> <ls n="ṚV.">9,112,4</ls>)¦ <ab>Nom. ag.</ab>
 <div n="1">— 1〉 {%fahrend, führend, ziehend%} ({#halasya#} <ls>HEMĀDRI 1,482,16</ls>), {%Führer%}. {#raTasya#} so <ab>v. a.</ab> {%Wagenpferd,%} {#halasya#} so <ab>v. a.</ab> {%Stier%}.
 <div n="1">— 2〉 {%Zugpferd%}.
 <div n="1">— 3〉 {%Zugochs, Stier%} <ls>RĀJAN. 19,24</ls>.
@@ -453683,8 +453683,8 @@
 <div n="2">— c〉 {%umgethan, umgelegt%} <ls>BĀLAR. 30,1</ls>.
 <div n="2">— d〉 {%wozu man ein Auge zudrückt, stillschweigend gestattet von%} (im <ab>Comp.</ab> vorangehend).
 <div n="m">— <ab>Caus.</ab> {#saMvyAyita#} {%gehüllt worden in%} (<ab>Acc.</ab>) <ls>HEM. PAR. 2,38</ls>.
-<div n="p">— Mit {#anusam#}, {#anusaMvyayasva#} <ls>PĀR. GṚHY. 4,12</ls> fehlerhaft; <ab>vgl.</ab> <ls>AV. 2,13,3. 19,24,5</ls>. {#anusaMvIta#} {%gehüllt in%} (im <ab>Comp.</ab> vorangehend).
-<div n="p">— Mit {#aBisam#} <ab>Med.</ab> {%dazu anziehen%} <ls>MĀN. GṚHY. 1,9</ls>. <ab>Vgl.</ab> <ls>AV. 2,13,2. 19,24,5</ls>.
+<div n="p">— Mit {#anusam#}, {#anusaMvyayasva#} <ls>PĀR. GṚHY. 4,12</ls> fehlerhaft; <ab>vgl.</ab> <ls>AV. 2,13,3.</ls> <ls n="AV.">19,24,5</ls>. {#anusaMvIta#} {%gehüllt in%} (im <ab>Comp.</ab> vorangehend).
+<div n="p">— Mit {#aBisam#} <ab>Med.</ab> {%dazu anziehen%} <ls>MĀN. GṚHY. 1,9</ls>. <ab>Vgl.</ab> <ls>AV. 2,13,2.</ls> <ls n="AV.">19,24,5</ls>.
 <div n="p">— Mit {#upasam#} <ab>Med.</ab> <ab>dass.</ab> <ls>AV. 19,24,5</ls>. {#upasaMvIta#} {%gehüllt in%} (im <ab>Comp.</ab> vorangehend).
 <LEND>
 <L>108533<pc>6-180-b<k1>vyA<k2>vyA<h>2
@@ -456074,7 +456074,7 @@
 {#vra/yas#}¦ <lex>n.</lex> etwa {%erdrückende Gewalt, Uebermacht%}. Nach <ls>SĀY.</ls> = {#varjana#}.
 <LEND>
 <L>109111<pc>6-189-a<k1>vraSc<k2>vraSc<h>1
-<hom>1.</hom> √{#vraSc#}¦, {#vfSca/ti#} (<ab>Pass.</ab> {#vfScyate#}) {%abhauen, zerschneiden, spalten, fällen%} (einen Baum) <ls>VAITĀN.</ls> <ls>MED.</ls> {#vfSca/te#} (wohl {#vfScya/te#} zu lesen) in der <ab>Bed.</ab> des Passivs <ls>AV. 6,136,3. 8,10,18</ls>. {#vfkaRan#} (!) <ab>Partic.</ab> <ls>BHĀG. P.</ls> {#vfkRa/#} ({#vfkna#} fehlerhaft) {%abgehauen, gespalten, gefällt%}. *<ab>Intens.</ab> {#varIvfScyate#}.
+<hom>1.</hom> √{#vraSc#}¦, {#vfSca/ti#} (<ab>Pass.</ab> {#vfScyate#}) {%abhauen, zerschneiden, spalten, fällen%} (einen Baum) <ls>VAITĀN.</ls> <ls>MED.</ls> {#vfSca/te#} (wohl {#vfScya/te#} zu lesen) in der <ab>Bed.</ab> des Passivs <ls>AV. 6,136,3.</ls> <ls n="AV.">8,10,18</ls>. {#vfkaRan#} (!) <ab>Partic.</ab> <ls>BHĀG. P.</ls> {#vfkRa/#} ({#vfkna#} fehlerhaft) {%abgehauen, gespalten, gefällt%}. *<ab>Intens.</ab> {#varIvfScyate#}.
 <div n="p">— Mit {#api#} {%abhauen, zerhauen%}.
 <div n="p">— Mit {#ava#} {%abschneiden, abtrennen%}.
 <div n="p">— Mit {#A#} {%abtrennen von, ausser Verbindung bringen —, verfeinden mit%} (<ab>Dat.</ab> oder <ab>Loc.</ab>). {#AvfScet#} und {#AvfSceta#} hier und da fehlerhaft für {#AvfScyeta#} <ab>Pass.</ab>
@@ -456417,7 +456417,7 @@
 <div n="1">— 6〉 {%ankündigen, vorhersagen, verheissen%}.
 <div n="1">— 7〉 *{#durgatO#} und {#hiMsAyAm#}.
 <div n="1">— 8〉 {#Sasta/#}
-<div n="2">— a〉 {%aufgesagt, recitirt%} <ls>ṚV. 3,53,3. 4,20,10</ls>.
+<div n="2">— a〉 {%aufgesagt, recitirt%} <ls>ṚV. 3,53,3.</ls> <ls n="ṚV.">4,20,10</ls>.
 <div n="2">— b〉 {%gepriesen, gelobt, gerühmt, empfohlen, für geeignet —, für gut —, für vorzüglich gehalten, faustus%} (von Gestirnen, Tagen <ab>u. s. w.</ab>).
 <div n="2">— c〉 {%prächtig, schön%}.
 <div n="2">— d〉 {%guter Dinge, wohlgemuth%}.
@@ -457054,7 +457054,7 @@
 <hom>2.</hom> {#Sakti/#}¦ <lex>f.</lex> {%Hülfe; Mittheilung%}.
 <LEND>
 <L>109335<pc>6-193-a<k1>Sakti<k2>Sa/kti<h>3
-<hom>3.</hom> {#Sa/kti#} und {#Sakti/#}¦ <lex>f.</lex> {%Speer%} <ls>ṚV. 10,134,6. 2,39,7</ls>. Auch *{#SaktI#}.
+<hom>3.</hom> {#Sa/kti#} und {#Sakti/#}¦ <lex>f.</lex> {%Speer%} <ls>ṚV. 10,134,6.</ls> <ls n="ṚV.">2,39,7</ls>. Auch *{#SaktI#}.
 <LEND>
 <L>109335.1<pc>6-193-a<k1>Sakti<k2>Sakti/
 {{Lbody=109335}}
@@ -458696,7 +458696,7 @@
 *{#Satakarman#}¦ <lex>m.</lex> {%der Planet Saturn%}.
 <LEND>
 <L>109728<pc>6-198-b<k1>SatakARqa<k2>Sata/kARqa
-{#Sata/kARqa#}¦ <lex>Adj.</lex> {%hundert Absätze habend%} <ls>AV. 19,32,1. 10,33,1</ls>.
+{#Sata/kARqa#}¦ <lex>Adj.</lex> {%hundert Absätze habend%} <ls>AV. 19,32,1.</ls> <ls n="AV.">10,33,1</ls>.
 <LEND>
 <L>109729<pc>6-198-b<k1>SatakiraRa<k2>SatakiraRa
 {#SatakiraRa#}¦ <lex>m.</lex> {%ein <ab>best.</ab>%} <is>Samādhi</is> <ls>KĀRAṆḌ. 52,5</ls>.
@@ -459490,7 +459490,7 @@
 {#Satavaktra#}¦ <lex>m.</lex> {%ein <ab>best.</ab> über Waffen gesprochener Zauberspruch%}.
 <LEND>
 <L>109926<pc>6-201-a<k1>SatavaDa<k2>Sata/vaDa
-{#Sata/vaDa#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%hundertfachen Tod bringend%} <ls>AV. 11,2,12. 12,5,16</ls>.
+{#Sata/vaDa#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%hundertfachen Tod bringend%} <ls>AV. 11,2,12.</ls> <ls n="AV.">12,5,16</ls>.
 <LEND>
 <L>109927<pc>6-201-a<k1>Satavani<k2>*Satavani
 *{#Satavani#}¦ <lex>m.</lex> <ab>N. pr.</ab> {%eines Mannes%}.
@@ -459803,7 +459803,7 @@
 {#SatAtfzRA/#}¦ <lex>f.</lex> fehlerhaft für {#SatA/tfRRa#} 2〉 <ls>TBR. 1,8,6,4.</ls> <ls n="TBR. 1,8,6,">5</ls>.
 <LEND>
 <L>110008<pc>6-202-a<k1>SatAtman<k2>SatA/tman
-{#SatA/tman#}¦ <lex>Adj.</lex> {%hundertfaches Leben habend, — gebend%} <ls>ṚV. 9,98,4. 10,33,9</ls>.
+{#SatA/tman#}¦ <lex>Adj.</lex> {%hundertfaches Leben habend, — gebend%} <ls>ṚV. 9,98,4.</ls> <ls n="ṚV.">10,33,9</ls>.
 <LEND>
 <L>110009<pc>6-202-a<k1>SatADika<k2>SatADika
 {#SatADika#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%hundert übersteigend, hundertundeins bildend%}.
@@ -461831,7 +461831,7 @@
 <div n="1">— 6〉 *{%Tod%}.
 <LEND>
 <L>110460<pc>6-209-a<k1>SayaDyE<k2>Saya/DyE
-{#Saya/DyE#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>2.</hom> {#SI#} <ls>ṚV. 2,17,6. 6,62,3</ls>.
+{#Saya/DyE#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>2.</hom> {#SI#} <ls>ṚV. 2,17,6.</ls> <ls n="ṚV.">6,62,3</ls>.
 <LEND>
 <L>110461<pc>6-209-a<k1>Sayana<k2>Sa/yana
 {#Sa/yana#}¦
@@ -478343,7 +478343,7 @@
 *{#SoBavyUha#} (?)¦ <lex>m.</lex> <ab>N. pr.</ab> eines Gelehrten.
 <LEND>
 <L>114456<pc>6-263-a<k1>SoBase<k2>SoBa/se
-{#SoBa/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>3.</hom> {#SuB#} <ls>ṚV. 1,94,10. 10,77,1</ls>.
+{#SoBa/se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>3.</hom> {#SuB#} <ls>ṚV. 1,94,10.</ls> <ls n="ṚV.">10,77,1</ls>.
 <LEND>
 <L>114457<pc>6-263-a<k1>SoBAka<k2>SoBAka
 {#SoBAka#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Dichters <ls>Z. d. d. m. G. 36,557</ls>.
@@ -478643,7 +478643,7 @@
 <div n="1">— 2〉 <lex>n.</lex> = {#SOwIra#} 2〉.
 <LEND>
 <L>114536<pc>6-264-a<k1>SORqIrya<k2>SORqIrya
-{#SORqIrya#}¦ <lex>n.</lex> = {#SOwIrya#} <ls>HARIV. 2,119,186. 3,4,22</ls>. <ls>Ind. St. 15,412</ls>.
+{#SORqIrya#}¦ <lex>n.</lex> = {#SOwIrya#} <ls>HARIV. 2,119,186.</ls> <ls n="HARIV.">3,4,22</ls>. <ls>Ind. St. 15,412</ls>.
 <LEND>
 <L>114537<pc>6-264-a<k1>SORqeya<k2>SORqeya
 {#SORqeya#}¦ <lex>m.</lex> <ab>Patron.</ab> oder <ab>Metron.</ab> Nur <ab>Pl.</ab>
@@ -482102,7 +482102,7 @@
 <div n="1">— 1〉 <ab>Act.</ab> <ab>Med.</ab> (später nur metrisch) {%hören, vernehmen, erfahren, — Etwas%} oder {%über%} (<ab>Acc.</ab>), — {%von Jmd%} (<ab>Gen.</ab>, <ab>Abl.</ab>, <ab>Instr.</ab>, {#muKAt#} oder {#sakASAt#}), — {%dass ist%} <ab>u. s. w.</ab> (mit doppeltem <ab>Acc.</ab>), {%hören —, achten auf Etwas%} (<ab>Acc.</ab>) oder {%Jmd%} (<ab>Gen.</ab>); {%beim Lehrer hören, lernen, studirn%}.
 <div n="1">— 2〉 <ab>Med.</ab> (vedisch) und <ab>Pass.</ab> {%gehört —, vernommen werden, — über%} (<ab>Acc.</ab>), — {%von Jmd%} (<ab>Gen.</ab>, <ab>Abl.</ab> oder {#muKAt#}); {%gehört werden, dass ist%} <ab>u. s. w.</ab>, {%bekannt sein als, heissen%} (mit prädicativem <ab>Nomin.</ab>); {%beim Lehrer gehört oder studirt werden, gelehrt werden, in%} einem Werke (<ab>Loc.</ab>) {%gelesen werden; gehört%} —, so <ab>v. a.</ab> {%ausgesprochen —, in der Rede angewandt werden%} (von einem Worte). Häufig <ab>impers.</ab> {#SrUyate#} {%man hört oder ich höre, — von Jmd%} (<ab>Abl.</ab>), — {%über%} (<ab>Gen.</ab>); {%man liest in%} (<ab>Loc.</ab>); {#SrUyatAm#} {%man höre oder höre%} [Page6-276-c] (2te <ab>Sg.</ab>).
 <div n="1">— 3〉 {#SuSruva/Ms#}
-<div n="2">— a〉 {%gehört habend%} (<ls>ṚV. 7,70,5. 10,71,5</ls>), — {%dass ist%} <ab>u. s. w.</ab> (mit doppeltem <ab>Acc.</ab>) Auch statt des verbi finiti.
+<div n="2">— a〉 {%gehört habend%} (<ls>ṚV. 7,70,5.</ls> <ls n="ṚV.">10,71,5</ls>), — {%dass ist%} <ab>u. s. w.</ab> (mit doppeltem <ab>Acc.</ab>) Auch statt des verbi finiti.
 <div n="2">— b〉 {%der gehört%} —, <ab>d. i.</ab> {%gelernt hat, ein Studirter%}.
 <div n="1">— 4〉 {#Sruta/#}
 <div n="2">— a〉 {%gehört, vernommen, worüber%} oder {%über wen man durchʼs Ohr eine Kunde hat%}. Häufig <lex>n.</lex> <ab>impers.</ab> {#purARe yanmayA Srutam#} so <ab>v. a.</ab> {%was ich im%} <is>Purāṇa</is> {%gelesen habe%}.
@@ -489273,7 +489273,7 @@
 <div n="1">— 3〉 {%Neige, Rest%}.
 <LEND>
 <L>117089<pc>7-011-a<k1>saMsrAvaRa<k2>saMsrAvaRa
-{#saMsrAvaRa#}¦ <lex>Adj.</lex> {%zusammenfliessend%} <ls>AV. 1,15,2. 19,1,2</ls>.
+{#saMsrAvaRa#}¦ <lex>Adj.</lex> {%zusammenfliessend%} <ls>AV. 1,15,2.</ls> <ls n="AV.">19,1,2</ls>.
 <LEND>
 <L>117090<pc>7-011-a<k1>saMsrAvaBAga<k2>saMsrAva/BAga
 {#saMsrAva/BAga#}¦ <lex>Adj.</lex> = {#saMsrava/BAga#}.
@@ -492509,7 +492509,7 @@
 {#saMca/kzi#}¦ <ab>Loc.</ab> <ab>Infin.</ab> zu {#cakz#} mit {#sam#} <ls>ṚV. 6,14,4</ls>.
 <LEND>
 <L>117876<pc>7-023-b<k1>saMcakze<k2>saMca/kze
-{#saMca/kze#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu {#cakz#} mit {#sam#} <ls>ṚV. 1,127,11. 7,18,20</ls>.
+{#saMca/kze#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu {#cakz#} mit {#sam#} <ls>ṚV. 1,127,11.</ls> <ls n="ṚV.">7,18,20</ls>.
 <LEND>
 <L>117877<pc>7-023-b<k1>saYcat<k2>*saYcat
 *{#saYcat#}¦ <lex>m.</lex> = {#pravAraka#}. Richtig {#saMScat#}.
@@ -495743,7 +495743,7 @@
 <LEND>
 <L>118603<pc>7-036-a<k1>sadohavirDAna<k2>sadohavirDAna/
 {#sadohavirDAna/#}¦ <lex>n.</lex>
-<div n="1">— 1〉 <ab>Du.</ab> und <ab>Pl.</ab> {%das%} <is>Sadas</is> {%und das%} <is>Havirdhāna</is> <ls>AV. 12,1,38. 9,6,7</ls>.
+<div n="1">— 1〉 <ab>Du.</ab> und <ab>Pl.</ab> {%das%} <is>Sadas</is> {%und das%} <is>Havirdhāna</is> <ls>AV. 12,1,38.</ls> <ls n="AV.">9,6,7</ls>.
 <div n="1">— 2〉 <ab>Pl.</ab> mit {#prajApateH#} Name verschiedener <is>Sāman</is> <ls>ĀRṢ. BR.</ls>
 <LEND>
 <L>118604<pc>7-036-a<k1>sadohavirDAnin<k2>sadohavirDAni/n
@@ -496063,7 +496063,7 @@
 <hom>1.</hom> {#sa/dru#}¦ <lex>Adj.</lex> {%laufend%} in einer Etymologie.
 <LEND>
 <L>118696<pc>7-037-a<k1>sadru<k2>sadru<h>2
-<hom>2.</hom> {#sadru#}¦ <lex>Adj.</lex> {%sitzend%} <ls>BHAṬṬ. 7,21. 21,20</ls>.
+<hom>2.</hom> {#sadru#}¦ <lex>Adj.</lex> {%sitzend%} <ls>BHAṬṬ. 7,21.</ls> <ls n="BHAṬṬ.">21,20</ls>.
 <LEND>
 <L>118697<pc>7-037-a<k1>sadvaMSa<k2>sadvaMSa<h>1
 <hom>1.</hom> {#sadvaMSa#}¦ <lex>m.</lex>
@@ -497318,7 +497318,7 @@
 {#saMdfSa#}¦ {%Aussehen%} in {#ma/DusaMdfSa#}.
 <LEND>
 <L>119001<pc>7-041-c<k1>saMdfSe<k2>saMdf/Se
-{#saMdf/Se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu {#darS#} mit {#sam#} <ls>ṚV. 2,13,5. 3,38,1</ls>. <ls>KAṬHOP. 6,9</ls> = <ls>ŚVETĀŚV. UP. 4,20</ls>.
+{#saMdf/Se#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu {#darS#} mit {#sam#} <ls>ṚV. 2,13,5.</ls> <ls n="ṚV.">3,38,1</ls>. <ls>KAṬHOP. 6,9</ls> = <ls>ŚVETĀŚV. UP. 4,20</ls>.
 <LEND>
 <L>119002<pc>7-041-c<k1>saMdfSya<k2>saMdfSya
 {#saMdfSya#}¦ <lex>Adj.</lex> {%anzusehen, erscheinend als%} (<ab>Nomin.</ab>).
@@ -501120,7 +501120,7 @@
 {#samaraMjaya#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Fürsten.
 <LEND>
 <L>120004<pc>7-056-a<k1>samaraYjita<k2>samaraYjita
-{#samaraYjita#}¦ <lex>Adj.</lex> {%gleichmässig%} <ls>HARIV. 11960. 11997. 12180</ls>.
+{#samaraYjita#}¦ <lex>Adj.</lex> {%gleichmässig%} <ls>HARIV. 11960.</ls> <ls n="HARIV.">11997.</ls> <ls n="HARIV.">12180</ls>.
 <LEND>
 <L>120005<pc>7-056-a<k1>samaraRa<k2>sama/raRa
 {#sama/raRa#}¦ <lex>n.</lex>
@@ -504054,7 +504054,7 @@
 <L>120778<pc>7-067-a<k1>samudriya<k2>samudri/ya
 {#samudri/ya#}¦
 <div n="1">— 1〉 <lex>Adj.</lex> (<lex>f.</lex> {#A#})
-<div n="2">— a〉 {%marinus%} <ls>ṚV. 1,25,7. 10,65,13</ls>.
+<div n="2">— a〉 {%marinus%} <ls>ṚV. 1,25,7.</ls> <ls n="ṚV.">10,65,13</ls>.
 <div n="2">— b〉 {%in der Kufe befindlich%}.
 <div n="1">— 2〉 <lex>n.</lex> {%ein <ab>best.</ab> Metrum%}.
 <LEND>
@@ -506438,7 +506438,7 @@
 <div n="1">— 1〉 {#atisArayAmAsa#} <ls>MBH. 3,665</ls> fehlerhaft für {#aBi˚#}.
 <div n="1">— 2〉 <ab>pass.</ab> {%Durchfall haben%} <ls>SUŚR. 1,118,16</ls>. mit {#purIzam#} <ab>Acc.</ab> <ab>dass.</ab> <ls>CARAKA. 6,10. 18</ls>.
 <div n="p">— Mit {#anu#}
-<div n="1">— 1〉 {%zufliessen, zulaufen%} <ls>ṚV. 5,53,2. 9,6,4</ls>.
+<div n="1">— 1〉 {%zufliessen, zulaufen%} <ls>ṚV. 5,53,2.</ls> <ls n="ṚV.">9,6,4</ls>.
 <div n="1">— 2〉 {%entlang gehen, nachlaufen, nachgehen, verfolgen;%} mit <ab>Acc.</ab>
 <div n="1">— 3〉 {%seinen Lauf —, seinen Gang richten nach%} (<ab>Acc.</ab>).
 <div n="1">— 4〉 {%gelangen zu%} (<ab>Acc.</ab>).
@@ -508647,7 +508647,7 @@
 {#sarvaMkaza#}¦
 <div n="1">— 1〉 <lex>Adj.</lex> (<lex>f.</lex> {#A#})
 <div n="2">— a〉 {%den ganzen Menschen aufreibend, überaus hart, — grausam%} <ls>BĀLAR. 111,15. 137,16. 171,8</ls>. <ls>HARṢAC. 222,21 (524,2)</ls>. [Page7-085-b] <ls>MAHĀVĪRAC. 17,13</ls>. <ls>BHĀM. V. 4,2</ls>. <ls>Z. d. d. m. G. 36,530</ls>. <ls>RĀJAT. 8,1615.</ls> <ls>SUBHĀṢITĀV. 641</ls>.
-<div n="2">— b〉 {%überall hindringend%} <ls>BHAṬṬ. 6,103. 19,28</ls>.
+<div n="2">— b〉 {%überall hindringend%} <ls>BHAṬṬ. 6,103.</ls> <ls n="BHAṬṬ.">19,28</ls>.
 <div n="1">— 2〉 <lex>f.</lex> {#A#} Titel von <is>Mallinātha</is>ʼs Commentar zum <is>Śiśupālavadha</is>.
 <LEND>
 <L>121743<pc>7-085-b<k1>sarvacakrA<k2>*sarvacakrA
@@ -511971,9 +511971,9 @@
 √{#saSc#}¦ {#sa/Scati#} (3te <ab>Pl.</ab>), auch <ab>Med.</ab> ({#saScata#} 3te <ab>Pl.</ab>)
 <div n="1">— 1〉 {%nachfolgen, befolgen%} <ls>ṚV. 1,101,3. 2,22,1-3</ls>.
 <div n="1">— 2〉 {%Jmd%} (<ab>Acc.</ab>) {%gehören%} <ls>ṚV. 7,90,3</ls>.
-<div n="1">— 3〉 {%Jmd%} (<ab>Acc.</ab>) {%ergeben sein%} <ls>ṚV. 1,64,12. 3,16,2. 7,26,4</ls>.
+<div n="1">— 3〉 {%Jmd%} (<ab>Acc.</ab>) {%ergeben sein%} <ls>ṚV. 1,64,12.</ls> <ls n="ṚV.">3,16,2.</ls> <ls n="ṚV.">7,26,4</ls>.
 <div n="1">— 4〉 {%Jmd%} [Page7-096-c] (<ab>Dat.</ab>) {%zu willen sein%} <ls>ṚV. 3,51,7</ls> (<ls>VĀLAKH. 3,7</ls>). {#sa/Scate#} <ab>Dat.</ab> <ab>Partic.</ab> <ls n="ṚV.">2,16,4</ls>.
-<div n="1">— 5〉 <ab>Partic.</ab> {#saSca/t#} {%Verfolger, Feind,%} <ls>ṚV. 1,42,7. 3,9,4. 7,97,4</ls>. <ab>Vgl.</ab> <hom>1.</hom> {#sac#}.
+<div n="1">— 5〉 <ab>Partic.</ab> {#saSca/t#} {%Verfolger, Feind,%} <ls>ṚV. 1,42,7.</ls> <ls n="ṚV.">3,9,4.</ls> <ls n="ṚV.">7,97,4</ls>. <ab>Vgl.</ab> <hom>1.</hom> {#sac#}.
 <div n="p">— Mit {#anu#} {%Jmd%} (<ab>Acc.</ab>) {%hold sein%} <ls>ṚV. 7,18,25</ls>.
 <LEND>
 <L>122668<pc>7-096-c<k1>saSmaSru<k2>*saSmaSru
@@ -512860,7 +512860,7 @@
 {#sahaDAnya#}¦ <lex>Adj.</lex> {%mit Lebensmitteln versehen%}.
 <LEND>
 <L>122890<pc>7-100-a<k1>sahaDyE<k2>sa/haDyE
-{#sa/haDyE#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#sah#} <ls>ṚV. 6,1,1. 7,31,12</ls>.
+{#sa/haDyE#}¦ <ab>Dat.</ab> <ab>Infin.</ab> zu <hom>1.</hom> {#sah#} <ls>ṚV. 6,1,1.</ls> <ls n="ṚV.">7,31,12</ls>.
 <LEND>
 <L>122891<pc>7-100-a<k1>sahana<k2>sahana
 {#sahana#}¦
@@ -513361,7 +513361,7 @@
 <LEND>
 <L>123033<pc>7-102-a<k1>sahasrakARqa<k2>saha/srakARqa
 {#saha/srakARqa#}¦
-<div n="1">— 1〉 <lex>Adj.</lex> {%aus tausend Stücken (Absätzen) bestehend%} <ls>AV. 2,7,3. 19,32,3</ls>.
+<div n="1">— 1〉 <lex>Adj.</lex> {%aus tausend Stücken (Absätzen) bestehend%} <ls>AV. 2,7,3.</ls> <ls n="AV.">19,32,3</ls>.
 <div n="1">— 2〉 <lex>f.</lex> {#sahasrakARqA#} {%weiss blühendes%} <is>Dūrvā</is>-{%Gras%}.
 <LEND>
 <L>123034<pc>7-102-a<k1>sahasrakiraRa<k2>sahasrakiraRa
@@ -513943,7 +513943,7 @@
 {#sahasrastotriya#}¦ <lex>Adj.</lex> {%aus tausend%} <is>Stotriya</is> {%bestehend%} <ls>ŚĀṄKH. ŚR. 16,22,1</ls>.
 <LEND>
 <L>123189<pc>7-103-c<k1>sahasrasTURa<k2>saha/srasTURa
-{#saha/srasTURa#}¦ <lex>Adj.</lex> {%von tausend Pfeilern getragen%} <ls>ṚV. 2,41,5. 5,26,6</ls>.
+{#saha/srasTURa#}¦ <lex>Adj.</lex> {%von tausend Pfeilern getragen%} <ls>ṚV. 2,41,5.</ls> <ls n="ṚV.">5,26,6</ls>.
 <LEND>
 <L>123190<pc>7-103-c<k1>sahasrasrota<k2>sahasrasrota
 {#sahasrasrota#} und {#˚s#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Berges.
@@ -514019,7 +514019,7 @@
 {#sahasrAnIka#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Fürsten.
 <LEND>
 <L>123209<pc>7-104-a<k1>sahasrApoza<k2>sahasrApoza/
-{#sahasrApoza/#}¦ <lex>m.</lex> = <hom>1.</hom> {#sahasrapoza/#} <ls>AV. 6,79,3. 7,48,2</ls>.
+{#sahasrApoza/#}¦ <lex>m.</lex> = <hom>1.</hom> {#sahasrapoza/#} <ls>AV. 6,79,3.</ls> <ls n="AV.">7,48,2</ls>.
 <LEND>
 <L>123210<pc>7-104-a<k1>sahasrApsas<k2>saha/srApsas
 {#saha/srApsas#}¦ <lex>Adj.</lex> nach <ls>SĀY.</ls> {%tausendgestaltig%}.
@@ -514058,7 +514058,7 @@
 *{#sahasrAraja#}¦ <lex>m.</lex> <ab>Pl.</ab> {%eine <ab>best.</ab> Götterordnung bei den%} <is>Jaina</is>.
 <LEND>
 <L>123220<pc>7-104-a<k1>sahasrArGa<k2>sahasrArGa/
-{#sahasrArGa/#} und {#saha/srArGa#}¦ <lex>Adj.</lex> {%tausend aufwiegend%} <ls>ṚV. 10,17,9</ls>. <ls>AV. 8,8,7. 18,1,43. 19,33,1</ls>.
+{#sahasrArGa/#} und {#saha/srArGa#}¦ <lex>Adj.</lex> {%tausend aufwiegend%} <ls>ṚV. 10,17,9</ls>. <ls>AV. 8,8,7.</ls> <ls n="AV.">18,1,43.</ls> <ls n="AV.">19,33,1</ls>.
 <LEND>
 <L>123220.1<pc>7-104-a<k1>sahasrArGa<k2>saha/srArGa
 {{Lbody=123220}}
@@ -534106,7 +534106,7 @@
 {#suSiTilI#}¦ <lex>Adv.</lex> mit {#kar#} {%stark lockern, — vermindern%}.
 <LEND>
 <L>128142<pc>7-170-a<k1>suSipra<k2>suSipra/
-{#suSipra/#} und {#suSiSa/pra#} (<ls>ṚV. 2,33,5. 3,30,3</ls>)¦ <lex>Adj.</lex> {%schönwangig,%} auch wohl {%schöne Kinnbergen habend%}.
+{#suSipra/#} und {#suSiSa/pra#} (<ls>ṚV. 2,33,5.</ls> <ls n="ṚV.">3,30,3</ls>)¦ <lex>Adj.</lex> {%schönwangig,%} auch wohl {%schöne Kinnbergen habend%}.
 <LEND>
 <L>128142.1<pc>7-170-a<k1>suSiSapra<k2>suSiSa/pra
 {{Lbody=128142}}
@@ -537674,7 +537674,7 @@
 {#sUryAgnI/#}¦ <ab>Nomin.</ab> <ab>Du.</ab> <lex>m.</lex> <is>Sūrya</is> {%und%} <is>Agni</is>.
 <LEND>
 <L>129042<pc>7-181-c<k1>sUryAcandramasA<k2>sUryAcandrama/sA
-{#sUryAcandrama/sA#} und {#˚masO#}¦ <ab>Nomin.</ab> <ab>Du.</ab> <lex>m.</lex> {%Sonne und Mond%} <ls>AV. 6,128,3. 11,3,34</ls>. Auch als <is>Dānava</is> bezeichnet; <ab>vgl.</ab> <ls>HARIV. 190</ls>.
+{#sUryAcandrama/sA#} und {#˚masO#}¦ <ab>Nomin.</ab> <ab>Du.</ab> <lex>m.</lex> {%Sonne und Mond%} <ls>AV. 6,128,3.</ls> <ls n="AV.">11,3,34</ls>. Auch als <is>Dānava</is> bezeichnet; <ab>vgl.</ab> <ls>HARIV. 190</ls>.
 <LEND>
 <L>129042.1<pc>7-181-c<k1>sUryAcandramasO<k2>sUryAcandramasO
 {{Lbody=129042}}
@@ -544126,7 +544126,7 @@
 {#stokaSam#}¦ <lex>Adv.</lex> {%tropfenweise, zu einem Bischen%}.
 <LEND>
 <L>130598<pc>7-203-c<k1>stokIya<k2>stokIya
-{#stokIya#} und {#sto/kya#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%auf Tropfen bezüglich,%} so heissen sowohl die Schmalzspenden {#Ahuti#} als Sprüche und Verse (<ls>VS. 22,6</ls>. <ls>TS. 7,1,14,1</ls>. <ls>ṚV. 1,75. 3,21</ls>), {%welche bei fallenden Tropfen angewandt werden%}.
+{#stokIya#} und {#sto/kya#}¦ <lex>Adj.</lex> (<lex>f.</lex> {#A#}) {%auf Tropfen bezüglich,%} so heissen sowohl die Schmalzspenden {#Ahuti#} als Sprüche und Verse (<ls>VS. 22,6</ls>. <ls>TS. 7,1,14,1</ls>. <ls>ṚV. 1,75.</ls> <ls n="ṚV.">3,21</ls>), {%welche bei fallenden Tropfen angewandt werden%}.
 <LEND>
 <L>130598.1<pc>7-203-c<k1>stokya<k2>sto/kya
 {{Lbody=130598}}
@@ -546512,7 +546512,7 @@
 <div n="2">— c〉 <bot>Salmalia malabarica</bot>.
 <div n="2">— d〉 = {#kakolI#}
 <div n="2">— e〉 <ab>Bez.</ab> {%des Lautes%} {#ja#}.
-<div n="1">— 4〉 <lex>n.</lex> <ab>Sg.</ab> und <ab>Pl.</ab> {%Widerstand%}. <ab>Acc.</ab> mit {#ava#}, {#tan#} <ab>Act.</ab> {%Jmds%} (<ab>Gen.</ab>) {%Widerstand brechen%} <ls>ṚV. 4,4,5. 8,19,20. 10,134,2</ls>. <ab>Med.</ab> {%seinen Widerstand brechen, sich nachgiebig zeigen%} <ls n="ṚV.">2,33,14</ls>. Mit {#A#}, {#tan#} <ab>Med.</ab> {%Widerstand entgegensetzen%} [Page7-215-b] <ls n="ṚV.">10,120,4</ls>.
+<div n="1">— 4〉 <lex>n.</lex> <ab>Sg.</ab> und <ab>Pl.</ab> {%Widerstand%}. <ab>Acc.</ab> mit {#ava#}, {#tan#} <ab>Act.</ab> {%Jmds%} (<ab>Gen.</ab>) {%Widerstand brechen%} <ls>ṚV. 4,4,5.</ls> <ls n="ṚV.">8,19,20.</ls> <ls n="ṚV.">10,134,2</ls>. <ab>Med.</ab> {%seinen Widerstand brechen, sich nachgiebig zeigen%} <ls n="ṚV.">2,33,14</ls>. Mit {#A#}, {#tan#} <ab>Med.</ab> {%Widerstand entgegensetzen%} [Page7-215-b] <ls n="ṚV.">10,120,4</ls>.
 <LEND>
 <L>131023<pc>7-215-b<k1>sTiraka<k2>sTiraka
 {#sTiraka#}¦ <lex>m.</lex> <ab>N. pr.</ab> eines Mannes.
@@ -551771,7 +551771,7 @@
 <div n="1">— 4〉 {%Traum%}. <lex>n.</lex> (!) <ls>R. ed. Bomb. 3,52,2</ls>. <ab>Acc.</ab> mit {#darS#} oder {#paS#} {%ein Traumgesicht haben, träumen%}.
 <LEND>
 <L>132191<pc>7-234-b<k1>svapna<k2>sva/pna<h>2
-<hom>2.</hom> {#sva/pna#}¦ nach <ls>AUFRECHT.</ls> <lex>Adj.</lex> = {#sva/pnam#} <ls>ṚV. 1,120,12. 8,2,18</ls>.
+<hom>2.</hom> {#sva/pna#}¦ nach <ls>AUFRECHT.</ls> <lex>Adj.</lex> = {#sva/pnam#} <ls>ṚV. 1,120,12.</ls> <ls n="ṚV.">8,2,18</ls>.
 <LEND>
 <L>132192<pc>7-234-b<k1>svapnakft<k2>*svapnakft
 *{#svapnakft#}¦
@@ -562969,7 +562969,7 @@
 {#hitvA/ya#}¦ <ab>Absol.</ab> zu <hom>2.</hom> {#hA#} <ls>ṚV. 10,14,8</ls>.
 <LEND>
 <L>134640<pc>7-274-b<k1>hitvI<k2>hitvI/
-{#hitvI/#}¦ <ab>desgl.</ab> <ls>ṚV. 2,38,6. 6,59,6. 9,69,9. 10,99,5</ls>.
+{#hitvI/#}¦ <ab>desgl.</ab> <ls>ṚV. 2,38,6.</ls> <ls n="ṚV.">6,59,6.</ls> <ls n="ṚV.">9,69,9.</ls> <ls n="ṚV.">10,99,5</ls>.
 <LEND>
 <L>134641<pc>7-274-b<k1>hiDmA<k2>hiDmA
 {#hiDmA#}¦ <lex>f.</lex> fehlerhaft für {#hikkA#}.
@@ -563661,7 +563661,7 @@
 <div n="1">— 2〉 <lex>m.</lex> <ab>N. pr.</ab> eines <is>Baida</is>.
 <LEND>
 <L>134815<pc>7-276-b<k1>hiraRyadA<k2>hiraRyadA/
-{#hiraRyadA/#}¦ <lex>Adj.</lex> {%Gold schenkend%} <ls>ṚV. 2,35,10. 10,107,2</ls>.
+{#hiraRyadA/#}¦ <lex>Adj.</lex> {%Gold schenkend%} <ls>ṚV. 2,35,10.</ls> <ls n="ṚV.">10,107,2</ls>.
 <LEND>
 <L>134816<pc>7-276-b<k1>hiraRyadAna<k2>hiraRyadAna
 {#hiraRyadAna#}¦ <lex>n.</lex> {%das Schenken von Gold%} <ls>BURNELL, T.</ls>
@@ -592276,7 +592276,7 @@
 {#paktrimatA#}¦ <lex>f.</lex> {%Reife%} (in übertragener <ab>Bed.</ab>) <ls>ALAṂKĀRAS. 13,b.</ls><info n="sup_5"/>
 <LEND>
 <L>207644<pc>5-258-c<k1>pakva<k2>pakva/
-{#pakva/#}¦ 2〉c〉 {%die verkohlten Reste und die Asche eines Leichnams%} <ls>AV. 12,3,2</ls>. <ls n="AV. 12,3,">7</ls>. <ls n="AV. 12,">9. 34</ls>.<info n="sup_5"/>
+{#pakva/#}¦ 2〉c〉 {%die verkohlten Reste und die Asche eines Leichnams%} <ls>AV. 12,3,2</ls>. <ls n="AV. 12,3,">7</ls>. <ls n="AV. 12,">9.</ls> <ls n="AV. 12,">34</ls>.<info n="sup_5"/>
 <LEND>
 <L>207645<pc>5-258-c<k1>pakvaka<k2>pakvaka/
 {#pakvaka/#}¦ nach <ls>AUFRECHT</ls> <lex>Adj.</lex> {%etwas gebildet, — verständig%}.<info n="sup_5"/>
