@@ -28,6 +28,9 @@ on:
       - '.github/workflows/guard-backstop.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   backstop:
     runs-on: ubuntu-latest

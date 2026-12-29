@@ -54,6 +54,9 @@ on:
           - nmmb
           - nybj
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -98,9 +101,11 @@ jobs:
           sudo apt-get update && sudo apt-get install -y libxml2-utils
 
       - name: Generate dictionary
+        env:
+          DICT: ${{ github.event.inputs.dictionary }}
         run: |
           cd sanskrit-lexicon/csl-pywork/v02
-          sh generate_dict.sh ${{ github.event.inputs.dictionary }} ../../${{ github.event.inputs.dictionary }}
+          sh generate_dict.sh "$DICT" "../../$DICT"
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v7

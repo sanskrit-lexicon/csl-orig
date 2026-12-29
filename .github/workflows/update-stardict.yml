@@ -9,6 +9,9 @@ on:
       - 'v02/**'
       - '.github/workflows/update-stardict.yml'
 
+permissions:
+  contents: read
+
 jobs:
   build-and-sync:
     runs-on: ubuntu-latest
