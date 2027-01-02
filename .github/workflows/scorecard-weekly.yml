@@ -17,7 +17,7 @@ permissions: read-all
 
 jobs:
   scorecard:
-    uses: gasyoun/.github/.github/workflows/scorecard.yml@main
+    uses: gasyoun/.github/.github/workflows/scorecard.yml@77555a432154664296b6bb676c2a896dba9ad93e # main
     permissions:
       contents: read
       security-events: write

@@ -14,6 +14,9 @@ on:
       - 'v02/**/*.txt'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   encoding:
     runs-on: ubuntu-latest
